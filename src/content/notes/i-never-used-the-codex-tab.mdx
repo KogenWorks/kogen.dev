@@ -1,0 +1,55 @@
+---
+title: "I never used the Codex tab"
+summary: "How to start a local conversation in the ChatGPT desktop app on macOS and move it into a section."
+author: "Almir Sarajčić"
+status: "published"
+publishedAt: "2026-12-12"
+---
+
+After a couple of weeks of workarounds, I finally found out why my new conversations in the ChatGPT desktop app were always created in the cloud instead of locally.
+
+I’d always started them through **Work** in the **ChatGPT** tab. To start a local conversation now, I have to switch to **Codex**.
+
+## How to start a local conversation
+
+Click **ChatGPT** in the top-left corner of the desktop app and select **Codex**.
+
+<img src="/notes/codex-sidebar/mode-selector.png" alt="The menu in the top-left corner of the macOS app with Codex selected." width="280" height="235" style="display: block; max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 18px 36px rgba(0, 0, 0, 0.28); margin: 36px auto;" />
+
+Choose **This computer**, select your project and start a new chat.
+
+<img src="/notes/codex-sidebar/this-computer.png" alt="This computer selected in Codex." width="145" height="55" style="display: block; max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 18px 36px rgba(0, 0, 0, 0.28); margin: 36px auto;" />
+
+On macOS, in version 26.1209.22210, I could drag the new chat into a section again. Right-clicking the chat also gave me the **Move to section** option.
+
+## Why I wanted local conversations
+
+I usually work on several projects at a time. I keep the conversations I’m working on in a section called **Focus** so I don’t have to look for them in each project.
+
+For example, I can move the Bookmarks conversation into Focus and keep it in the ElixirDrops project. When I’m done with it, I remove it from Focus. It stays in its project or I move it to some other section.
+
+<img src="/notes/codex-sidebar/elixirdrops-sections.png" alt="The section picker for Feature · Bookmarks in ElixirDrops, with Focus, In progress and Parked." width="558" height="166" style="display: block; max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 18px 36px rgba(0, 0, 0, 0.28); margin: 36px auto;" />
+
+## What changed in November
+
+In version **26.1111.71025**, when I selected a local project in **Work** and started a conversation, ChatGPT created it locally. After I updated to **26.1120.50957**, I followed the same steps and ChatGPT created the conversation in the cloud.
+
+I [noticed the change](/notes/2026-11-26/fine-i-ll-fix-chatgpt-myself/) when I tried to drag a new conversation into Focus. I could still move my old local chats, but I couldn’t move the new one. **Move to section** was missing from its menu too.
+
+I could still choose my project in **Work**. What I couldn’t find was an option to start the conversation locally.
+
+<img src="/notes/codex-sidebar/work-composer.png" alt="The full Work screen in ChatGPT, with Chat and Work at the top and Choose project below the composer." width="680" height="503" style="display: block; max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 18px 36px rgba(0, 0, 0, 0.28); margin: 36px auto;" />
+
+## Why I never used the Codex tab
+
+I use Kogen, Kogen Studio and ChatGPT to build software. Until recently, I never had to use the **Codex** tab in ChatGPT for that.
+
+I was wrong when I [said I couldn’t create local conversations anymore](https://x.com/ultrathinktrash/status/2131626474033811835). I could still create them. I just didn’t know how.
+
+OpenAI keeps changing how the app works without telling users what changed. When someone selects a local project in **Work**, the app should tell them where the conversation will be created and how to start a local one.
+
+I’ve [updated my desktop tweaks](https://github.com/almirsarajcic/harness-tweaks/tree/main/tweaks/chatgpt-desktop/codex-mode) to open the app directly in Codex. I removed the ChatGPT option from the sidebar. I’ve never used Dot either, so I hid it too.
+
+<figure style="width: 360px; max-width: 100%; margin: 36px auto; overflow: hidden; border-radius: 12px; box-shadow: 0 18px 36px rgba(0, 0, 0, 0.28);">
+  <img src="/notes/codex-sidebar/codex-sidebar.png" alt="My sidebar with Codex, New chat, Scheduled, Plugins and the Focus section." width="750" height="480" style="width: 104.166667%; max-width: none; margin: -1.111111% -2.083333%;" />
+</figure>
