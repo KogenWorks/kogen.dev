@@ -97,8 +97,8 @@ the separate paragraph blocks before saving and again on the live post.
 
 ## Project
 
-[Source](https://github.com/KogenAI/kogen) · [Website](https://kogen.dev) ·
-[Contact](mailto:contact@kogen.dev)
+[Source](https://github.com/KogenWorks/kogen) · [Website](https://kogen.dev) ·
+[Contact](mailto:almir@optimum.ba)
 
 Copyright 2026 Optimum Tech, LLC. Licensed under [Apache 2.0](LICENSE).
 Third-party font licenses are included in `public/fonts/`.

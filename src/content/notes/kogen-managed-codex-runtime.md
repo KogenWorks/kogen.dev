@@ -35,4 +35,4 @@ That lets me update Codex for my own use without changing Kogen's runtime.
 Updating Kogen's version is a separate decision, made after testing that
 version with Kogen.
 
-[See the Kogen runtime contract](https://github.com/KogenAI/kogen/blob/8a6a08f6/.kogen/intents/complete/isolate-codex-sessions/INTENT.md)
+[See the Kogen runtime contract](https://github.com/KogenWorks/kogen/blob/8a6a08f6/.kogen/intents/complete/isolate-codex-sessions/INTENT.md)

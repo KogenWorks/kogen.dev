@@ -58,4 +58,4 @@ So I ended up with one Go program for the CLI and engine. There’s no Erlang an
 
 I wanted the code written the way you’d write Go, while passing the same acceptance scenarios. Those specs are what let me do that without having to explain the app all over again.
 
-[The code and setup instructions are on GitHub](https://github.com/KogenAI/kogen).
+[The code and setup instructions are on GitHub](https://github.com/KogenWorks/kogen).

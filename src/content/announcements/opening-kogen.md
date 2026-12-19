@@ -17,4 +17,4 @@ The core now uses Codex CLI inside Kogen’s own repository. You shape a feature
 
 The next step is to use that core to build the rest of Kogen, one shaped feature at a time. It isn’t ready for general use, and the larger design will change as I learn from building it.
 
-This marks the day the ongoing work becomes public. You can [explore the source](https://github.com/KogenAI/kogen) or [read the origins](/origins/) for the longer story.
+This marks the day the ongoing work becomes public. You can [explore the source](https://github.com/KogenWorks/kogen) or [read the origins](/origins/) for the longer story.

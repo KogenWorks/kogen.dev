@@ -27,4 +27,4 @@ not a general-purpose shell sandbox.
 The principle is simple: let a coding agent use tests to do its job, but do not
 let its own success report become the evidence that the job is finished.
 
-[See the pre-execution probe](https://github.com/KogenAI/kogen/blob/main/.kogen/intents/complete/automated-verification-ownership/evidence/preexecution-probe.md)
+[See the pre-execution probe](https://github.com/KogenWorks/kogen/blob/main/.kogen/intents/complete/automated-verification-ownership/evidence/preexecution-probe.md)

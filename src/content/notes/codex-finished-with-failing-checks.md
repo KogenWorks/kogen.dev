@@ -12,4 +12,4 @@ I can see why that’s the exit code. We wanted Codex to stop there, and it stop
 
 So what would I put in the `if`? The result of the check. We already have that in Kogen, so I can leave the exit code alone and use the result we saved when the Build goes to accept the change. This was on Codex CLI 0.154.0, by the way. I just wanted to see what came back for each of those two runs.
 
-[See the probe and its recorded results](https://github.com/KogenAI/kogen/blob/aef8b98a1c9356516f914bd649dd6ecdae956f4d/.kogen/intents/complete/unify-verification/evidence/native-stop-findings.md)
+[See the probe and its recorded results](https://github.com/KogenWorks/kogen/blob/aef8b98a1c9356516f914bd649dd6ecdae956f4d/.kogen/intents/complete/unify-verification/evidence/native-stop-findings.md)

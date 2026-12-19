@@ -10,7 +10,7 @@ It's about time I showed how to install and use Kogen properly. I haven't been m
 So, here we are. We've set up three installation methods.
 
 - For naïve people, [curl and Homebrew](/get-started/#install).
-- For masochists, [building from source](https://github.com/KogenAI/kogen#install).
+- For masochists, [building from source](https://github.com/KogenWorks/kogen#install).
 
 Your agent can handle any of the three, so pick whichever you prefer. The [getting-started page](/get-started/) has the commands. You can give it to an agent with command-line access and ask it to set up Kogen in your repository.
 
