@@ -6,9 +6,9 @@ status: "published"
 publishedAt: "2026-12-21"
 ---
 
-In [Tuning macOS for development](/notes/2026-10-30/tuning-macos-for-development/), I wrote about tuning a Mac I sit at. This Note is about a Mac nobody sits at, where coding agents run builds and tests on their own.
+Sometimes I'd catch `fseventsd` using 100% of a CPU core during my builds. Investigating why led me to tens of thousands of files a day still landing on the system volume from Xcode, simulators, tool installs and agent state, and from there down the whole rabbit hole of setting up my Mac Studio as a Mac nobody sits at.
 
-In that Note, I wrote that I hadn't tried `.fseventsd/no_log` on this workload. I've used it on two Macs since. It stops `fseventsd` from writing event history to disk, though `fseventsd` still uses CPU while builds churn through temp files.
+In [Tuning macOS for development](/notes/2026-10-30/tuning-macos-for-development/), I wrote about a Mac I sit at and noted I hadn't tried `.fseventsd/no_log` on this workload. I've used it on two Macs since: it stops `fseventsd` from writing event history to disk, though `fseventsd` still uses CPU while builds churn through temp files.
 
 ## One build account
 
