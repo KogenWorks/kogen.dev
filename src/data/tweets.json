@@ -1,0 +1,1716 @@
+{
+  "2052809885763747935": {
+    "__typename": "Tweet",
+    "id_str": "2052809885763747935",
+    "lang": "zxx",
+    "created_at": "2026-05-08T17:56:30.000Z",
+    "text": "http://x.com/i/article/2052796100608974848",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [
+        {
+          "indices": [
+            0,
+            42
+          ],
+          "url": "http://x.com/i/article/2052796100608974848",
+          "expanded_url": "http://x.com/i/article/2052796100608974848",
+          "display_url": "x.com/i/article/2052796100608974…"
+        }
+      ],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2052809885763747935",
+      "name": "Thariq",
+      "screen_name": "trq212",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/1976939058741039104/r3GgzqRh_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2052809885763747935"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 18073,
+    "conversation_count": 1088,
+    "news_action_type": "conversation"
+  },
+  "2053035151601352872": {
+    "__typename": "Tweet",
+    "id_str": "2053035151601352872",
+    "lang": "en",
+    "created_at": "2026-05-09T08:51:38.000Z",
+    "text": "Unlimited usage must be nice.\n\nI’ll keep using Markdown with my limited Claude subscription.\n\nWe solved this a long time ago:\n- Markdown exports to HTML\n- HTML works within Markdown",
+    "display_text_range": [
+      0,
+      181
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2053035151601352872",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2053035151601352872"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 0,
+    "conversation_count": 0,
+    "news_action_type": "conversation",
+    "quoted_tweet": {
+      "__typename": "Tweet",
+      "id_str": "2052809885763747935",
+      "lang": "zxx",
+      "created_at": "2026-05-08T17:56:30.000Z",
+      "text": "http://x.com/i/article/2052796100608974848",
+      "display_text_range": [
+        0,
+        42
+      ],
+      "entities": {
+        "hashtags": [],
+        "user_mentions": [],
+        "urls": [
+          {
+            "indices": [
+              0,
+              42
+            ],
+            "url": "http://x.com/i/article/2052796100608974848",
+            "expanded_url": "http://x.com/i/article/2052796100608974848",
+            "display_url": "x.com/i/article/2052796100608974…"
+          }
+        ],
+        "symbols": []
+      },
+      "user": {
+        "id_str": "2052809885763747935",
+        "name": "Thariq",
+        "screen_name": "trq212",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/1976939058741039104/r3GgzqRh_normal.jpg",
+        "profile_image_shape": "Circle",
+        "verified": false,
+        "is_blue_verified": false
+      },
+      "edit_control": {
+        "edit_tweet_ids": [
+          "2052809885763747935"
+        ],
+        "editable_until_msecs": "0",
+        "is_edit_eligible": false,
+        "edits_remaining": "0"
+      },
+      "isEdited": false,
+      "isStaleEdit": false,
+      "favorite_count": 18070,
+      "conversation_count": 1088,
+      "news_action_type": "conversation",
+      "reply_count": 1088,
+      "retweet_count": 2310,
+      "self_thread": {
+        "id_str": "2052809885763747935"
+      }
+    }
+  },
+  "2073527099952881756": {
+    "__typename": "Tweet",
+    "id_str": "2073527099952881756",
+    "lang": "en",
+    "created_at": "2026-07-04T21:59:19.000Z",
+    "text": "You don't need Fable",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2073527099952881756",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2073527099952881756"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 4,
+    "conversation_count": 0,
+    "news_action_type": "conversation"
+  },
+  "2084918291349574010": {
+    "__typename": "Tweet",
+    "id_str": "2084918291349574010",
+    "lang": "en",
+    "created_at": "2026-08-05T08:23:51.000Z",
+    "text": "Terra is getting crazy.\n\nIt auto-compacted context so many times in the past half an hour for me, and even did two in a row without doing any work in between. 😕",
+    "display_text_range": [
+      0,
+      160
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2084918291349574010",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2084918291349574010"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 4,
+    "conversation_count": 1,
+    "news_action_type": "conversation",
+    "mediaDetails": [
+      {
+        "type": "photo",
+        "media_url_https": "https://pbs.twimg.com/media/HO8d4XyaQAACrG6.png",
+        "original_info": {
+          "width": 536,
+          "height": 434
+        }
+      }
+    ]
+  },
+  "2094401942801788979": {
+    "__typename": "Tweet",
+    "id_str": "2094401942801788979",
+    "lang": "en",
+    "created_at": "2026-08-31T12:28:29.000Z",
+    "text": "Oh, how wrong I was about HTML vs Markdown for output.\n\nNow I tell Codex and Claude Code: no terminal output. Just give me HTML reports as artifacts/sites.",
+    "display_text_range": [
+      0,
+      155
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2094401942801788979",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2094401942801788979"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 5,
+    "conversation_count": 0,
+    "news_action_type": "conversation",
+    "mediaDetails": [
+      {
+        "type": "photo",
+        "media_url_https": "https://pbs.twimg.com/media/HRDOxPFXcAAAaBo.png",
+        "original_info": {
+          "width": 740,
+          "height": 156
+        }
+      }
+    ],
+    "quoted_tweet": {
+      "__typename": "Tweet",
+      "id_str": "2053035151601352872",
+      "lang": "en",
+      "created_at": "2026-05-09T08:51:38.000Z",
+      "text": "Unlimited usage must be nice.\n\nI’ll keep using Markdown with my limited Claude subscription.\n\nWe solved this a long time ago:\n- Markdown exports to HTML\n- HTML works within Markdown",
+      "display_text_range": [
+        0,
+        181
+      ],
+      "entities": {
+        "hashtags": [],
+        "user_mentions": [],
+        "urls": [],
+        "symbols": []
+      },
+      "user": {
+        "id_str": "2053035151601352872",
+        "name": "Almir Sarajčić // software factories, vibe coding",
+        "screen_name": "ultrathinktrash",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+        "profile_image_shape": "Circle",
+        "verified": false,
+        "is_blue_verified": false
+      },
+      "edit_control": {
+        "edit_tweet_ids": [
+          "2053035151601352872"
+        ],
+        "editable_until_msecs": "0",
+        "is_edit_eligible": false,
+        "edits_remaining": "0"
+      },
+      "isEdited": false,
+      "isStaleEdit": false,
+      "favorite_count": 0,
+      "conversation_count": 0,
+      "news_action_type": "conversation",
+      "reply_count": 0,
+      "retweet_count": 0,
+      "self_thread": {
+        "id_str": "2053035151601352872"
+      }
+    }
+  },
+  "2098099194812666060": {
+    "__typename": "Tweet",
+    "id_str": "2098099194812666060",
+    "lang": "en",
+    "created_at": "2026-09-10T17:20:03.000Z",
+    "text": "Who this?",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2098099194812666060",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2098099194812666060"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 0,
+    "conversation_count": 1,
+    "news_action_type": "conversation",
+    "mediaDetails": [
+      {
+        "type": "photo",
+        "media_url_https": "https://pbs.twimg.com/media/HR3yFqVWcAYCPQH.png",
+        "original_info": {
+          "width": 302,
+          "height": 308
+        }
+      }
+    ]
+  },
+  "2098264518899970172": {
+    "__typename": "Tweet",
+    "id_str": "2098264518899970172",
+    "lang": "en",
+    "created_at": "2026-09-11T04:16:59.000Z",
+    "text": "I'm late to the game.\n\nThis just started showing up to me last night.\nMust be a bug.\nI never conjured this little creature.\n@thsottiaux",
+    "display_text_range": [
+      0,
+      135
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "indices": [
+            124,
+            135
+          ],
+          "screen_name": "thsottiaux",
+          "name": "thsottiaux",
+          "id_str": "0"
+        }
+      ],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2098264518899970172",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2098264518899970172"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 0,
+    "conversation_count": 1,
+    "news_action_type": "conversation",
+    "in_reply_to_screen_name": "ultrathinktrash",
+    "in_reply_to_status_id_str": "2098099194812666060"
+  },
+  "2099780079307944437": {
+    "__typename": "Tweet",
+    "id_str": "2099780079307944437",
+    "lang": "en",
+    "created_at": "2026-09-15T08:39:17.000Z",
+    "text": "@thsottiaux, rather fix this please.\nhttps://x.com/ultrathinktrash/status/2098084714321989651",
+    "display_text_range": [
+      0,
+      93
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "indices": [
+            0,
+            11
+          ],
+          "screen_name": "thsottiaux",
+          "name": "thsottiaux",
+          "id_str": "0"
+        }
+      ],
+      "urls": [
+        {
+          "indices": [
+            37,
+            93
+          ],
+          "url": "https://x.com/ultrathinktrash/status/2098084714321989651",
+          "expanded_url": "https://x.com/ultrathinktrash/status/2098084714321989651",
+          "display_url": "x.com/ultrathinktrash/status/209…"
+        }
+      ],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2099780079307944437",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2099780079307944437"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 1,
+    "conversation_count": 0,
+    "news_action_type": "conversation",
+    "in_reply_to_screen_name": "ultrathinktrash",
+    "in_reply_to_status_id_str": "2099779544899006650",
+    "quoted_tweet": {
+      "__typename": "Tweet",
+      "id_str": "2098084714321989651",
+      "lang": "en",
+      "created_at": "2026-09-10T16:22:31.000Z",
+      "text": "Thanks, @OpenAI",
+      "display_text_range": [
+        0,
+        15
+      ],
+      "entities": {
+        "hashtags": [],
+        "user_mentions": [
+          {
+            "indices": [
+              8,
+              15
+            ],
+            "screen_name": "OpenAI",
+            "name": "OpenAI",
+            "id_str": "0"
+          }
+        ],
+        "urls": [],
+        "symbols": []
+      },
+      "user": {
+        "id_str": "2098084714321989651",
+        "name": "Almir Sarajčić // software factories, vibe coding",
+        "screen_name": "ultrathinktrash",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+        "profile_image_shape": "Circle",
+        "verified": false,
+        "is_blue_verified": false
+      },
+      "edit_control": {
+        "edit_tweet_ids": [
+          "2098084714321989651"
+        ],
+        "editable_until_msecs": "0",
+        "is_edit_eligible": false,
+        "edits_remaining": "0"
+      },
+      "isEdited": false,
+      "isStaleEdit": false,
+      "favorite_count": 14,
+      "conversation_count": 2,
+      "news_action_type": "conversation",
+      "mediaDetails": [
+        {
+          "type": "photo",
+          "media_url_https": "https://pbs.twimg.com/media/HR3krkfawAM6kG5.jpg",
+          "original_info": {
+            "width": 1660,
+            "height": 314
+          }
+        }
+      ],
+      "in_reply_to_screen_name": "ultrathinktrash",
+      "in_reply_to_status_id_str": "2097959270222283067",
+      "reply_count": 2,
+      "retweet_count": 0,
+      "self_thread": {
+        "id_str": "2098084714321989651"
+      }
+    }
+  },
+  "2100991421104685491": {
+    "__typename": "Tweet",
+    "id_str": "2100991421104685491",
+    "lang": "en",
+    "created_at": "2026-09-18T16:52:43.000Z",
+    "text": "I was just looking to see if someone wrote about the link between intermittent reinforcement and random usage limit resets - how we got addicted to Codex.\n\nThis guy explains it well.",
+    "display_text_range": [
+      0,
+      182
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2100991421104685491",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2100991421104685491"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 1,
+    "conversation_count": 0,
+    "news_action_type": "conversation",
+    "quoted_tweet": {
+      "__typename": "Tweet",
+      "id_str": "2091010976317661590",
+      "lang": "en",
+      "created_at": "2026-08-22T03:54:00.000Z",
+      "text": "OpenAI turned a rate limiter into the best growth loop in AI. Codex went from 3M users in April to 20M this week, adding 5M in the last 9 days alone, and the engine is a reset button one guy presses from his desk.\n\nThe loop is simple. Usage limits create scarcity, and scarcity makes a reset feel like a gift instead of a refund. Tibo has posted the word \"reset\" nearly 100 times since November, at unpredictable hours, for unpredictable reasons. Hit 5M users, reset. Bug report, reset. Bug fixed, reset. Unpredictable rewards on a variable schedule is the exact reinforcement pattern casinos spend billions engineering. OpenAI got it for free from a quota system.\n\nAnd the community response proves how deep it runs. There's a fan-built site tracking 26 verified resets, complete with \"believers\" keeping vigil for the next one and art of Tibo sleeping, because no reset has ever landed during San Francisco night hours.\n\nPeople are holding vigils for a rate limit.\n\nOpenAI knows exactly what it has. Five days before this free reset, they started selling resets for up to $80 on the $200 Pro plan. Same button. One week it's an $80 product, the next it's a gift to 20 million users. The meter became the monetization surface and the marketing channel at the same time, which is a strange thing to say about a feature that exists to tell you no.\n\nThe trade underneath is real too. OpenAI reportedly raised $122B this year against an 18-month runway projection, so compute is the scarcest thing they own, and they keep handing it out in celebratory doses anyway. Because what it buys back is 20 million people checking a meter and feeling grateful every time it refills.",
+      "display_text_range": [
+        0,
+        1670
+      ],
+      "entities": {
+        "hashtags": [],
+        "user_mentions": [],
+        "urls": [],
+        "symbols": []
+      },
+      "user": {
+        "id_str": "2091010976317661590",
+        "name": "Aakash Gupta",
+        "screen_name": "aakashgupta",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/2021355466216062976/8MDXp7vR_normal.jpg",
+        "profile_image_shape": "Circle",
+        "verified": false,
+        "is_blue_verified": false
+      },
+      "edit_control": {
+        "edit_tweet_ids": [
+          "2091010976317661590"
+        ],
+        "editable_until_msecs": "0",
+        "is_edit_eligible": false,
+        "edits_remaining": "0"
+      },
+      "isEdited": false,
+      "isStaleEdit": false,
+      "favorite_count": 25,
+      "conversation_count": 1,
+      "news_action_type": "conversation",
+      "reply_count": 1,
+      "retweet_count": 2,
+      "self_thread": {
+        "id_str": "2091010976317661590"
+      }
+    }
+  },
+  "2101009392611278961": {
+    "__typename": "Tweet",
+    "id_str": "2101009392611278961",
+    "lang": "en",
+    "created_at": "2026-09-18T18:04:08.000Z",
+    "text": "We're adding support for AGENTS.md to Claude Code. \n\nStarting today in version 2.1.277, if there is no CLAUDE.md in a folder, Claude will check for and use AGENTS.md.\n\nYou can toggle this behavior in /config.",
+    "display_text_range": [
+      0,
+      208
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2101009392611278961",
+      "name": "Thariq",
+      "screen_name": "trq212",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/1976939058741039104/r3GgzqRh_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2101009392611278961"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 31215,
+    "conversation_count": 2042,
+    "news_action_type": "conversation"
+  },
+  "2101036988425974195": {
+    "__typename": "Tweet",
+    "id_str": "2101036988425974195",
+    "lang": "en",
+    "created_at": "2026-09-18T19:53:48.000Z",
+    "text": "@trq212 What does this mean for @ file references? Are you gradually going to move away from them, or are the file references going to be supported in AGENTS.md too?",
+    "display_text_range": [
+      0,
+      165
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "indices": [
+            0,
+            7
+          ],
+          "screen_name": "trq212",
+          "name": "trq212",
+          "id_str": "0"
+        }
+      ],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2101036988425974195",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2101036988425974195"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 0,
+    "conversation_count": 0,
+    "news_action_type": "conversation",
+    "in_reply_to_screen_name": "trq212",
+    "in_reply_to_status_id_str": "2101009392611278961"
+  },
+  "2101280681842053472": {
+    "__typename": "Tweet",
+    "id_str": "2101280681842053472",
+    "lang": "en",
+    "created_at": "2026-09-19T12:02:09.000Z",
+    "text": "Got that natural reset. First thing I'm working on: fixing my workflows to not rely on ChatGPT anymore.\n\nI'll finally try cheaper LLMs from alternative providers that I'd falsely believed were insufficient for daily tasks.\n\nWe're not obligated to stay with Anthropic and OpenAI.",
+    "display_text_range": [
+      0,
+      278
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2101280681842053472",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2101280681842053472"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 1,
+    "conversation_count": 1,
+    "news_action_type": "conversation",
+    "mediaDetails": [
+      {
+        "type": "photo",
+        "media_url_https": "https://pbs.twimg.com/media/HSk-BH0XAAAVcNn.jpg",
+        "original_info": {
+          "width": 1470,
+          "height": 474
+        }
+      }
+    ]
+  },
+  "2101938029958922587": {
+    "__typename": "Tweet",
+    "id_str": "2101938029958922587",
+    "lang": "en",
+    "created_at": "2026-09-21T07:34:13.000Z",
+    "text": "Pi beats Claude Code and Codex with their own models.\n\nIt’s sad that even with access to private models and effectively unlimited token budgets, OpenAI and Anthropic haven't optimized their harnesses to get the most out of their own models.\n\nhttps://harnesstax.github.io",
+    "display_text_range": [
+      0,
+      270
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [
+        {
+          "indices": [
+            242,
+            270
+          ],
+          "url": "https://harnesstax.github.io",
+          "expanded_url": "https://harnesstax.github.io",
+          "display_url": "harnesstax.github.io"
+        }
+      ],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2101938029958922587",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2101938029958922587"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 3,
+    "conversation_count": 4,
+    "news_action_type": "conversation"
+  },
+  "2112712984644784534": {
+    "__typename": "Tweet",
+    "id_str": "2112712984644784534",
+    "lang": "en",
+    "created_at": "2026-10-21T01:10:02.000Z",
+    "text": "Day 16/\n\nYou can now cache for 12h in the API and for logged in users across Codex & Work we keep cache forever and you don’t have any penalty for coming back to an old conversation or resuming after a few hours and are now guaranteed to hit the cache.",
+    "display_text_range": [
+      0,
+      252
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2112712984644784534",
+      "name": "Tibo",
+      "screen_name": "thsottiaux",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2112712984644784534"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 15409,
+    "conversation_count": 2553,
+    "news_action_type": "conversation",
+    "quoted_tweet": {
+      "__typename": "Tweet",
+      "id_str": "2112603916076781778",
+      "lang": "en",
+      "created_at": "2026-10-20T17:56:38.000Z",
+      "text": "You can now choose 12-hour prompt caching in the API.\n\nPersistent agents, like dots, reuse context throughout the day. \n\nYou can keep shared instructions, tools, and context cached longer and pay the lower cached-input rate, even when requests are hours apart.",
+      "display_text_range": [
+        0,
+        260
+      ],
+      "entities": {
+        "hashtags": [],
+        "user_mentions": [],
+        "urls": [],
+        "symbols": []
+      },
+      "user": {
+        "id_str": "2112603916076781778",
+        "name": "OpenAI Developers",
+        "screen_name": "OpenAIDevs",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_normal.jpg",
+        "profile_image_shape": "Circle",
+        "verified": false,
+        "is_blue_verified": false
+      },
+      "edit_control": {
+        "edit_tweet_ids": [
+          "2112603916076781778"
+        ],
+        "editable_until_msecs": "0",
+        "is_edit_eligible": false,
+        "edits_remaining": "0"
+      },
+      "isEdited": false,
+      "isStaleEdit": false,
+      "favorite_count": 3584,
+      "conversation_count": 314,
+      "news_action_type": "conversation",
+      "reply_count": 314,
+      "retweet_count": 181,
+      "self_thread": {
+        "id_str": "2112603916076781778"
+      }
+    }
+  },
+  "2112970475072844048": {
+    "__typename": "Tweet",
+    "id_str": "2112970475072844048",
+    "lang": "en",
+    "created_at": "2026-10-21T18:13:13.000Z",
+    "text": "You update PHP.\nI rewrite my app in Rust.\n\nWe are not the same.",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2112970475072844048",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2112970475072844048"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 203,
+    "conversation_count": 62,
+    "news_action_type": "conversation",
+    "mediaDetails": [
+      {
+        "type": "video",
+        "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2112968781941133312/img/JVH2m1wo5p_eXPdq.jpg",
+        "original_info": {
+          "width": 1762,
+          "height": 1294
+        },
+        "video_info": {
+          "aspect_ratio": [
+            1762,
+            1294
+          ],
+          "variants": [
+            {
+              "content_type": "video/mp4",
+              "bitrate": 1,
+              "url": "https://video.twimg.com/amplify_video/2112968781941133312/vid/avc1/1762x1294/shcNGHkKIVk5A9MO.mp4"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "2113156432874918231": {
+    "__typename": "Tweet",
+    "id_str": "2113156432874918231",
+    "lang": "en",
+    "created_at": "2026-10-22T06:32:08.000Z",
+    "text": "A bit late to the debate over DHH's Campfire benchmarks.\n\nHow would you build Campfire in each stack, following its conventions and leveraging its strengths?\n\nHere's how with https://stack.menu.",
+    "display_text_range": [
+      0,
+      194
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [
+        {
+          "indices": [
+            175,
+            193
+          ],
+          "url": "https://stack.menu",
+          "expanded_url": "https://stack.menu",
+          "display_url": "stack.menu"
+        }
+      ],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2113156432874918231",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2113156432874918231"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 10,
+    "conversation_count": 1,
+    "news_action_type": "conversation",
+    "mediaDetails": [
+      {
+        "type": "video",
+        "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2113154150603055104/img/AXSj4ijPh6T1p2Is.jpg",
+        "original_info": {
+          "width": 3020,
+          "height": 1718
+        },
+        "video_info": {
+          "aspect_ratio": [
+            3020,
+            1718
+          ],
+          "variants": [
+            {
+              "content_type": "video/mp4",
+              "bitrate": 1,
+              "url": "https://video.twimg.com/amplify_video/2113154150603055104/vid/avc1/3020x1718/bkrGm9sdRYfRuAIW.mp4"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "2114594000896176329": {
+    "__typename": "Tweet",
+    "id_str": "2114594000896176329",
+    "lang": "en",
+    "created_at": "2026-10-26T05:44:31.000Z",
+    "text": "@thsottiaux Hopefully in the morning.\nI can't spend all this constructively in an hour.",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "indices": [
+            0,
+            11
+          ],
+          "screen_name": "thsottiaux",
+          "name": "thsottiaux",
+          "id_str": "0"
+        }
+      ],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2114594000896176329",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2114594000896176329"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 2,
+    "conversation_count": 0,
+    "news_action_type": "conversation",
+    "mediaDetails": [
+      {
+        "type": "photo",
+        "media_url_https": "https://pbs.twimg.com/media/HViL8ZfXwAAWZzG.png",
+        "original_info": {
+          "width": 552,
+          "height": 506
+        }
+      }
+    ],
+    "in_reply_to_screen_name": "thsottiaux",
+    "in_reply_to_status_id_str": "2114588174249071102"
+  },
+  "2114639196694700059": {
+    "__typename": "Tweet",
+    "id_str": "2114639196694700059",
+    "lang": "en",
+    "created_at": "2026-10-26T08:44:07.000Z",
+    "text": "Guys, the reset already landed 2 hours ago. You're just wasting your new fresh weekly allowance.",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2114639196694700059",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2114639196694700059"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 0,
+    "conversation_count": 0,
+    "news_action_type": "conversation",
+    "mediaDetails": [
+      {
+        "type": "photo",
+        "media_url_https": "https://pbs.twimg.com/media/HVi0zIwWIAA0g02.png",
+        "original_info": {
+          "width": 694,
+          "height": 178
+        }
+      }
+    ]
+  },
+  "2125284868414394550": {
+    "__typename": "Tweet",
+    "id_str": "2125284868414394550",
+    "lang": "en",
+    "created_at": "2026-11-24T17:46:13.000Z",
+    "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll out more broadly. \n\nLet us know what you think and where we can improve!",
+    "display_text_range": [
+      0,
+      210
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2125284868414394550",
+      "name": "Tibo",
+      "screen_name": "thsottiaux",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2125284868414394550"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 7801,
+    "conversation_count": 3591,
+    "news_action_type": "conversation"
+  },
+  "2125850915798409402": {
+    "__typename": "Tweet",
+    "id_str": "2125850915798409402",
+    "lang": "en",
+    "created_at": "2026-11-26T07:15:29.000Z",
+    "text": "Is anyone using sections in ChatGPT?\nSuddenly I can't move new chats into sections - neither through menus or drag 'n' drop.\n\nChatGPT desktop app 26.1120.50957 on macOS.\n\nTagging @ajambrosino @thsottiaux in the past was useless, but I'll try.",
+    "display_text_range": [
+      0,
+      242
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "indices": [
+            179,
+            191
+          ],
+          "screen_name": "ajambrosino",
+          "name": "ajambrosino",
+          "id_str": "0"
+        },
+        {
+          "indices": [
+            192,
+            203
+          ],
+          "screen_name": "thsottiaux",
+          "name": "thsottiaux",
+          "id_str": "0"
+        }
+      ],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2125850915798409402",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2125850915798409402"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 0,
+    "conversation_count": 1,
+    "news_action_type": "conversation",
+    "mediaDetails": [
+      {
+        "type": "photo",
+        "media_url_https": "https://pbs.twimg.com/media/HYCJeX7XEAAi0Pq.jpg",
+        "original_info": {
+          "width": 954,
+          "height": 452
+        }
+      },
+      {
+        "type": "photo",
+        "media_url_https": "https://pbs.twimg.com/media/HYCJRP5WwAAXONX.png",
+        "original_info": {
+          "width": 488,
+          "height": 654
+        }
+      }
+    ]
+  },
+  "2125885865276612896": {
+    "__typename": "Tweet",
+    "id_str": "2125885865276612896",
+    "lang": "en",
+    "created_at": "2026-11-26T09:34:21.000Z",
+    "text": "Here are the bugs I’ve reported (most already sent in DMs):\n\nCan’t send messages after update",
+    "display_text_range": [
+      0,
+      93
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2125885865276612896",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2125885865276612896"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 0,
+    "conversation_count": 2,
+    "news_action_type": "conversation",
+    "mediaDetails": [
+      {
+        "type": "photo",
+        "media_url_https": "https://pbs.twimg.com/media/HYCpQnYWsAAiCb0.jpg",
+        "original_info": {
+          "width": 1572,
+          "height": 2540
+        }
+      }
+    ],
+    "in_reply_to_screen_name": "ultrathinktrash",
+    "in_reply_to_status_id_str": "2125883729470259652",
+    "quoted_tweet": {
+      "__typename": "Tweet",
+      "id_str": "2115864675787440291",
+      "lang": "en",
+      "created_at": "2026-10-29T17:53:44.000Z",
+      "text": "@ajambrosino Ability to archive whole projects, not just its chats.",
+      "display_text_range": [
+        0,
+        67
+      ],
+      "entities": {
+        "hashtags": [],
+        "user_mentions": [
+          {
+            "indices": [
+              0,
+              12
+            ],
+            "screen_name": "ajambrosino",
+            "name": "ajambrosino",
+            "id_str": "0"
+          }
+        ],
+        "urls": [],
+        "symbols": []
+      },
+      "user": {
+        "id_str": "2115864675787440291",
+        "name": "Almir Sarajčić // software factories, vibe coding",
+        "screen_name": "ultrathinktrash",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+        "profile_image_shape": "Circle",
+        "verified": false,
+        "is_blue_verified": false
+      },
+      "edit_control": {
+        "edit_tweet_ids": [
+          "2115864675787440291"
+        ],
+        "editable_until_msecs": "0",
+        "is_edit_eligible": false,
+        "edits_remaining": "0"
+      },
+      "isEdited": false,
+      "isStaleEdit": false,
+      "favorite_count": 1,
+      "conversation_count": 0,
+      "news_action_type": "conversation",
+      "in_reply_to_screen_name": "ajambrosino",
+      "in_reply_to_status_id_str": "2115855769665147254",
+      "reply_count": 0,
+      "retweet_count": 0,
+      "self_thread": {
+        "id_str": "2115864675787440291"
+      }
+    }
+  },
+  "2125894684643856566": {
+    "__typename": "Tweet",
+    "id_str": "2125894684643856566",
+    "lang": "en",
+    "created_at": "2026-11-26T10:09:24.000Z",
+    "text": "@ajambrosino Can you open the source code for the desktop app? At this point, I'm willing to fix it myself. You and your team post memes instead of dealing with real issues.",
+    "display_text_range": [
+      0,
+      173
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "indices": [
+            0,
+            12
+          ],
+          "screen_name": "ajambrosino",
+          "name": "ajambrosino",
+          "id_str": "0"
+        }
+      ],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2125894684643856566",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2125894684643856566"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 1,
+    "conversation_count": 0,
+    "news_action_type": "conversation",
+    "in_reply_to_screen_name": "ultrathinktrash",
+    "in_reply_to_status_id_str": "2125885865276612896"
+  },
+  "2125900548155003016": {
+    "__typename": "Tweet",
+    "id_str": "2125900548155003016",
+    "lang": "en",
+    "created_at": "2026-11-26T10:32:42.000Z",
+    "text": "Boys, I fixed ChatGPT desktop app.\n\nAMA",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2125900548155003016",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2125900548155003016"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 0,
+    "conversation_count": 1,
+    "news_action_type": "conversation"
+  },
+  "2125900946664456313": {
+    "__typename": "Tweet",
+    "id_str": "2125900946664456313",
+    "lang": "en",
+    "created_at": "2026-11-26T10:34:17.000Z",
+    "text": "@ajambrosino I'll work for quarter of what your team member's average salary is and I can replace at least 2 people.",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "indices": [
+            0,
+            12
+          ],
+          "screen_name": "ajambrosino",
+          "name": "ajambrosino",
+          "id_str": "0"
+        }
+      ],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2125900946664456313",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2125900946664456313"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 0,
+    "conversation_count": 0,
+    "news_action_type": "conversation",
+    "in_reply_to_screen_name": "ultrathinktrash",
+    "in_reply_to_status_id_str": "2125900548155003016"
+  },
+  "2126412242950439299": {
+    "__typename": "Tweet",
+    "id_str": "2126412242950439299",
+    "lang": "en",
+    "created_at": "2026-11-27T20:26:00.000Z",
+    "text": "The ChatGPT/Codex team is ruining my life, so I'm fixing their macOS app myself.\n\nI added a Section button to the sidebar. Moving a chat from Focus to In progress now takes two clicks.\n\nThis is a tiny fix. I've got a long list. Writing how I did it tomorrow.",
+    "display_text_range": [
+      0,
+      258
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2126412242950439299",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2126412242950439299"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 3,
+    "conversation_count": 4,
+    "news_action_type": "conversation",
+    "mediaDetails": [
+      {
+        "type": "video",
+        "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2126374738381414400/img/v88bqv3xNWP04SJD.jpg",
+        "original_info": {
+          "width": 3024,
+          "height": 1964
+        },
+        "video_info": {
+          "aspect_ratio": [
+            3024,
+            1964
+          ],
+          "variants": [
+            {
+              "content_type": "video/mp4",
+              "bitrate": 1,
+              "url": "https://video.twimg.com/amplify_video/2126374738381414400/vid/avc1/3024x1964/xJ13ob3NfnsSFg9Z.mp4"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "2126418170907160650": {
+    "__typename": "Tweet",
+    "id_str": "2126418170907160650",
+    "lang": "en",
+    "created_at": "2026-11-27T20:49:33.000Z",
+    "text": "@ultrathinktrash does it still launch after your changes, or do you have to re-sign the bundle?",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "indices": [
+            0,
+            16
+          ],
+          "screen_name": "ultrathinktrash",
+          "name": "ultrathinktrash",
+          "id_str": "0"
+        }
+      ],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2126418170907160650",
+      "name": "Dmytro Virych",
+      "screen_name": "dmytrovirych",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2104046792341938176/sePDP6JM_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2126418170907160650"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 0,
+    "conversation_count": 1,
+    "news_action_type": "conversation",
+    "in_reply_to_screen_name": "ultrathinktrash",
+    "in_reply_to_status_id_str": "2126412242950439299"
+  },
+  "2128174466907930758": {
+    "__typename": "Tweet",
+    "id_str": "2128174466907930758",
+    "lang": "en",
+    "created_at": "2026-12-02T17:08:27.000Z",
+    "text": "who here runs their coding agents in full yolo mode on their main machine?\n\n> no sandbox\n> no approvals\n\nwhat's the worst thing it's done to you so far?",
+    "display_text_range": [
+      0,
+      152
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2128174466907930758",
+      "name": "Wes Winder",
+      "screen_name": "weswinder",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/1715989128511152128/2TCTGz2K_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2128174466907930758"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 369,
+    "conversation_count": 330,
+    "news_action_type": "conversation"
+  },
+  "2128389832481313252": {
+    "__typename": "Tweet",
+    "id_str": "2128389832481313252",
+    "lang": "en",
+    "created_at": "2026-12-03T07:24:14.000Z",
+    "text": "@weswinder I've been doing it for 2 years in Cursor, Claude Code, OpenCode, Codex, Kogen - always YOLO mode.\n\nSo far nothing bad happened. Hopefully my lucky streak continues 🤞",
+    "display_text_range": [
+      0,
+      176
+    ],
+    "entities": {
+      "hashtags": [],
+      "user_mentions": [
+        {
+          "indices": [
+            0,
+            10
+          ],
+          "screen_name": "weswinder",
+          "name": "weswinder",
+          "id_str": "0"
+        }
+      ],
+      "urls": [],
+      "symbols": []
+    },
+    "user": {
+      "id_str": "2128389832481313252",
+      "name": "Almir Sarajčić // software factories, vibe coding",
+      "screen_name": "ultrathinktrash",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/2119151699860373504/3ZXM9tJ2_normal.jpg",
+      "profile_image_shape": "Circle",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    "edit_control": {
+      "edit_tweet_ids": [
+        "2128389832481313252"
+      ],
+      "editable_until_msecs": "0",
+      "is_edit_eligible": false,
+      "edits_remaining": "0"
+    },
+    "isEdited": false,
+    "isStaleEdit": false,
+    "favorite_count": 0,
+    "conversation_count": 1,
+    "news_action_type": "conversation",
+    "in_reply_to_screen_name": "weswinder",
+    "in_reply_to_status_id_str": "2128174466907930758"
+  }
+}

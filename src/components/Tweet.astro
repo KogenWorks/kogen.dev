@@ -1,0 +1,15 @@
+---
+import EmbeddedTweet from "astro-tweet-embedded";
+import tweets from "../data/tweets.json";
+import { fetchVxTweet } from "../lib/vxtwitter.mjs";
+
+interface Props {
+  id: string;
+}
+
+const { id } = Astro.props;
+const cached = (tweets as Record<string, any>)[id];
+const tweet = cached ?? (await fetchVxTweet(id));
+---
+
+<EmbeddedTweet tweet={tweet} />
