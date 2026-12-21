@@ -79,8 +79,11 @@ import Tweet from 'astro-tweet';
 <Tweet id="2114594000896176329" />
 ```
 
-The component fetches tweet text, avatars and media during rendering/building.
-Rebuild to refresh them; do not copy profile images into `public/`.
+`astro-tweet` is aliased to `src/components/Tweet.astro`, which reads cached
+tweet payloads from `src/data/tweets.json` first and falls back to `vxtwitter`.
+After adding or updating embeds, run `node scripts/sync-tweets.mjs` (or
+`--refresh`) and commit `src/data/tweets.json`; do not copy profile images into
+`public/`.
 
 A Note's web page going live is not "published" on its own: the Kogen website
 workflow's default is that publishing a Note includes its established social
