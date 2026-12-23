@@ -5,7 +5,7 @@ author: "Almir Sarajčić"
 status: "published"
 publishedAt: "2026-10-31"
 ---
-Recently, we extracted [Kogen Loop](https://github.com/KogenAI/kogen-loop) into its own repo. We did it to be able to use the rest of our harness around Claude Code (due to Anthropic's terms) besides our custom loop. We thought this would also make that part of the system faster to build and easier to improve.
+Recently, we extracted [Kogen Loop](https://github.com/KogenWorks/kogen-loop) into its own repo. We did it to be able to use the rest of our harness around Claude Code (due to Anthropic's terms) besides our custom loop. We thought this would also make that part of the system faster to build and easier to improve.
 
 The loop is now a Go library and a CLI you can use on its own. Our agent works with Claude through an API key, ChatGPT through a subscription or API key, SuperGrok and OpenCode Go. When we want Claude Code through a Claude subscription, we can run that instead and keep the rest of Kogen around it.
 
@@ -24,13 +24,13 @@ That last call still needs checking. In Kogen, I want to see whether the result 
 The source is public. Build it using the Go version specified in the repository:
 
 ```sh
-git clone https://github.com/KogenAI/kogen-loop.git
+git clone https://github.com/KogenWorks/kogen-loop.git
 cd kogen-loop
 go build -o bin/kogen-loop ./cmd/kogen-loop
 bin/kogen-loop capabilities --json
 ```
 
-The capabilities command works without credentials. The [caller contract](https://github.com/KogenAI/kogen-loop/blob/main/docs/contract/loop-v1.md) describes the library interface, process protocol, tasks, events and cancellation.
+The capabilities command works without credentials. The [caller contract](https://github.com/KogenWorks/kogen-loop/blob/main/docs/contract/loop-v1.md) describes the library interface, process protocol, tasks, events and cancellation.
 
 I've written about [what we've tried changing in the harness](/notes/2026-10-31/build-your-own-harness/), including the batching tool we left out because the comparison didn’t show a reliable cost reduction.
 
@@ -39,6 +39,6 @@ I've written about [what we've tried changing in the harness](/notes/2026-10-31/
 
 A lot of my work now revolves around preparing properties and measurements for different components so I can then let agents hill-climb and improve. With the loop on its own, we can give it a set of tasks and checks and compare it with Codex CLI. It either passes a task or it doesn't, and we can see how much it cost to get there.
 
-The [current comparisons with Codex CLI](https://github.com/KogenAI/kogen-bench/tree/main/reproduce/h2h30-sub-route-tokens) give us a reason to keep working on it. On 24 Go tasks, with the same Terra model at matched medium and high effort, both passed every task. Loop used about 40% of Codex's token-equivalents per passed task.
+The [current comparisons with Codex CLI](https://github.com/KogenWorks/kogen-bench/tree/main/reproduce/h2h30-sub-route-tokens) give us a reason to keep working on it. On 24 Go tasks, with the same Terra model at matched medium and high effort, both passed every task. Loop used about 40% of Codex's token-equivalents per passed task.
 
-A [separate same-key API comparison](https://github.com/KogenAI/kogen-bench/tree/main/reproduce/replayconf-14task-high) found lower cost at high effort on 14 fresh Go tasks, with both passing every task. The companion Note explains those results and why we're optimizing for a narrower workflow.
+A [separate same-key API comparison](https://github.com/KogenWorks/kogen-bench/tree/main/reproduce/replayconf-14task-high) found lower cost at high effort on 14 fresh Go tasks, with both passing every task. The companion Note explains those results and why we're optimizing for a narrower workflow.

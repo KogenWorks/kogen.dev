@@ -33,13 +33,13 @@ I can keep returning to Kogen’s approved-Intent runs and measuring them. We ex
 
 ## Running our loop and Codex
 
-For the [first comparison](https://github.com/KogenAI/kogen-bench/tree/main/reproduce/h2h30-sub-route-tokens), we gave Kogen Loop and Codex CLI the same Terra model and 24 Go tasks. We ran both at medium effort and then both at high. They passed everything at both efforts, which made the cost comparison fairly straightforward: how much did each use to get the task done?
+For the [first comparison](https://github.com/KogenWorks/kogen-bench/tree/main/reproduce/h2h30-sub-route-tokens), we gave Kogen Loop and Codex CLI the same Terra model and 24 Go tasks. We ran both at medium effort and then both at high. They passed everything at both efforts, which made the cost comparison fairly straightforward: how much did each use to get the task done?
 
 At medium, Loop used 38.9% of Codex’s token-equivalents per passed task. At high, it used 42.2%. It used fewer on every individual task too, at both efforts. These were subscription-route runs, so we’re counting token-equivalents, with different weights for uncached input, cached input and output.
 
 ![Our coding agent versus Codex CLI on Go tasks with the same Terra model at matched effort. Subscription-route token-equivalents per passed task: medium 32,697 versus 84,035; high 40,747 versus 96,476. Both passed all 24 tasks at both efforts. Separate same-key API round: both passed all 14 tasks at high effort, with list-price costs per pass of $0.0876 versus $0.1053.](/notes/build-your-own-harness/our-agent-vs-codex-20261031.png)
 
-We checked API costs separately, putting both through the same key on [14 fresh Go tasks](https://github.com/KogenAI/kogen-bench/tree/main/reproduce/replayconf-14task-high) at high effort. They passed everything again. At API list prices, a pass cost $0.0876 with Loop and $0.1053 with Codex, with Loop cheaper on thirteen of the fourteen tasks. In [another twelve-task round](https://github.com/KogenAI/kogen-bench/tree/main/reproduce/batch-tool-confirm-12task), both passed everything and the costs per pass were $0.1101 and $0.1420.
+We checked API costs separately, putting both through the same key on [14 fresh Go tasks](https://github.com/KogenWorks/kogen-bench/tree/main/reproduce/replayconf-14task-high) at high effort. They passed everything again. At API list prices, a pass cost $0.0876 with Loop and $0.1053 with Codex, with Loop cheaper on thirteen of the fourteen tasks. In [another twelve-task round](https://github.com/KogenWorks/kogen-bench/tree/main/reproduce/batch-tool-confirm-12task), both passed everything and the costs per pass were $0.1101 and $0.1420.
 
 ## Getting the model to use a tool
 
