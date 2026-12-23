@@ -80,5 +80,5 @@ reaches the model, not on what the configuration files contain, so the next
 formatter or refactor can't quietly change it again.
 
 Whether you use `CLAUDE.md`, `AGENTS.md`, agent definitions or plain system
-prompts ([I have opinions](/notes/i-dont-want-agents-md/)), the canary check
+prompts ([I have opinions](/notes/2026-09-20/i-dont-want-agents-md/)), the canary check
 takes an afternoon. Count what comes back, and trust that number over the files.

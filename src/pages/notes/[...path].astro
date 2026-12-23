@@ -1,17 +1,30 @@
 ---
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { visibleNotes, noteDateLabel, notePath } from '../../lib/notes';
+import { visibleNotes, noteDateLabel, notePath, noteUrl } from '../../lib/notes';
+import site from '../../../agent-site.json';
 export async function getStaticPaths() {
- return (await visibleNotes()).map(note => ({params:{path:notePath(note)},props:{note}}));
+ const notes = await visibleNotes();
+ return notes.map((note, i) => ({params:{path:notePath(note)},props:{note,newer:notes[i-1],older:notes[i+1]}}));
 }
-const { note } = Astro.props;
+const { note, newer, older } = Astro.props;
+const related = [['Newer', newer], ['Older', older]].filter(([, entry]) => entry) as [string, NonNullable<typeof newer>][];
+const url = new URL(Astro.url.pathname, site.origin).href;
+const jsonLd = note.data.status === 'published' ? {
+ '@context': 'https://schema.org', '@type': 'BlogPosting', headline: note.data.title, description: note.data.summary, url, mainEntityOfPage: url,
+ image: new URL(`/notes/social/${note.id}.png`, site.origin).href,
+ datePublished: note.data.publishedAt!.toISOString(), dateModified: (note.data.updatedAt ?? note.data.publishedAt)!.toISOString(),
+ author: {'@type': 'Person', '@id': 'https://almirsarajcic.com/#person', name: note.data.author},
+ publisher: {'@type': 'Organization', '@id': site.organization['@id'], name: site.organization.name, url: site.organization.url},
+} : undefined;
 const { Content } = await render(note);
 ---
-<Base title={`${note.data.title} — Kogen`} description={note.data.summary} socialImagePath={`/notes/social/${note.id}.png`} socialImageWidth={1200} socialImageHeight={630} socialImageAlt={`${note.data.title} — Kogen Note`}>
+<Base title={`${note.data.title} — Kogen`} description={note.data.summary} socialImagePath={`/notes/social/${note.id}.png`} socialImageWidth={1200} socialImageHeight={630} socialImageAlt={`${note.data.title} — Kogen Note`} type="article" jsonLd={jsonLd}>
  <main id="main" class="wrap"><article class="prose note"><p class="eyebrow"><a href="/notes/">Notes</a></p><h1>{note.data.title}</h1>
  <p class="post-meta">{note.data.author}{note.data.status === 'draft' ? ' · Draft' : <> · <time datetime={note.data.publishedAt!.toISOString()}>{noteDateLabel(note.data.publishedAt!)}</time></>}{note.data.updatedAt && <> · Updated <time datetime={note.data.updatedAt.toISOString()}>{noteDateLabel(note.data.updatedAt)}</time></>}</p>
  {note.data.status === 'draft' && <p class="draft-note">This note is an editorial draft. Its publication date is still to be confirmed.</p>}
- <Content/><a class="back" href="/notes/">← All notes</a>
+ <Content/>
+ {related.length > 0 && <div class="more-notes"><h2>More notes</h2><ul>{related.map(([label, entry]) => <li>{label}: <a href={noteUrl(entry)}>{entry.data.title}</a></li>)}</ul></div>}
+ <a class="back" href="/notes/">← All notes</a>
  </article></main>
 </Base>

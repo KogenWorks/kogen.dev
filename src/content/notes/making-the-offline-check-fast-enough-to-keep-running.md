@@ -45,4 +45,4 @@ run concurrently, not because the work itself is expensive. Isolating the
 unsafe part is often cheaper than it looks, and it's usually worth doing
 before you reach for a smaller, faster-but-weaker subset of checks.
 
-[See the accepted Intent and evidence](https://github.com/KogenWorks/kogen/tree/cf1fe217/.kogen/intents/complete/fast-reliable-offline-checks)
+[See the accepted Intent and evidence](https://github.com/KogenWorks/kogen-ex/tree/cf1fe217/.kogen/intents/complete/fast-reliable-offline-checks)
