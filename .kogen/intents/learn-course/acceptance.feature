@@ -64,6 +64,7 @@ Feature: Kogen Learn page
       | /notes/          | Notes         |
       | /announcements/  | Announcements |
       | /origins/        | Origins       |
+      | /studio/         | Studio        |
     Then learn-course: each of these pages has exactly that main navigation:
       | dist/index.html               |
       | dist/learn/index.html         |

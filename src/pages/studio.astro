@@ -1,0 +1,466 @@
+---
+import Base from '../layouts/Base.astro';
+
+const checkoutUrl = (value: string | undefined, subject: string) => {
+  const trimmed = typeof value === 'string' ? value.trim() : '';
+  return trimmed || `mailto:almir@optimum.ba?subject=${encodeURIComponent(subject)}`;
+};
+
+const isExternal = (href: string) => /^https?:\/\//.test(href);
+
+const tiers = [
+  {
+    id: 'founding',
+    name: 'Founding / Early Access',
+    price: '$99/yr',
+    meta: 'First 20 buyers',
+    summary: 'Local BYOK workspace with 1 seat, unlimited products and repositories.',
+    features: [
+      '1 workspace per install',
+      'Unlimited products and repositories',
+      'Local BYOK provider keys',
+      '1 seat included',
+      'Offline Ed25519 license key',
+    ],
+    cta: 'Buy Founding',
+    href: checkoutUrl(import.meta.env.PUBLIC_STUDIO_CHECKOUT_FOUNDING_URL, 'Kogen Studio - Founding / Early Access ($99/yr)'),
+    primary: true,
+  },
+  {
+    id: 'solo',
+    name: 'Solo',
+    price: '$199/yr',
+    meta: 'Individual builder',
+    summary: 'Local BYOK workspace for shipping your own products and repositories.',
+    features: [
+      '1 workspace per install',
+      'Unlimited products and repositories',
+      'Local BYOK provider keys',
+      '1 seat included',
+      'Offline Ed25519 license key',
+    ],
+    cta: 'Buy Solo',
+    href: checkoutUrl(import.meta.env.PUBLIC_STUDIO_CHECKOUT_SOLO_URL, 'Kogen Studio - Solo ($199/yr)'),
+    primary: true,
+  },
+  {
+    id: 'team',
+    name: 'Team',
+    price: '$499/yr',
+    meta: 'Up to 5 seats',
+    summary: 'Self-hosted BYOK workspace with a soft warning only on extra seats.',
+    features: [
+      '1 workspace per install',
+      'Unlimited products and repositories',
+      'Self-hosted BYOK provider keys',
+      'Up to 5 seats (soft warning only)',
+      'Offline Ed25519 license key',
+    ],
+    cta: 'Buy Team',
+    href: checkoutUrl(import.meta.env.PUBLIC_STUDIO_CHECKOUT_TEAM_URL, 'Kogen Studio - Team ($499/yr)'),
+    primary: true,
+  },
+  {
+    id: 'setup',
+    name: 'Optional Setup / Onboarding',
+    price: '$1,500',
+    meta: 'One-time',
+    summary: 'Optional 2-day setup and onboarding for your host, keys, and first repository.',
+    features: [
+      '2-day guided setup and onboarding',
+      'Host and self-hosted workspace configuration',
+      'BYOK provider connection check',
+      'First repository workflow walkthrough',
+    ],
+    cta: 'Request Setup',
+    href: checkoutUrl(import.meta.env.PUBLIC_STUDIO_CHECKOUT_SETUP_URL, 'Kogen Studio - Optional Setup / Onboarding ($1,500)'),
+    primary: false,
+  },
+];
+---
+<Base
+  title="Kogen Studio - Local and self-hosted BYOK workspace"
+  description="Product Room, Lab, and Workshop in one local or self-hosted BYOK workspace with unlimited products and repositories and offline Ed25519 licensing."
+  socialImagePath="/brand/brand-studio-m1-og.png"
+  socialImageWidth={1200}
+  socialImageHeight={630}
+  socialImageAlt="Kogen Studio - Product Room, Lab, and Workshop in one local BYOK workspace."
+>
+  <main id="main" class="wrap studio">
+    <section class="studio-hero">
+      <div class="studio-hero-copy">
+        <p class="eyebrow studio-eyebrow">
+          <img src="/brand/brand-studio-m1-mark-light.svg" width="16" height="16" alt="" />
+          <span>Commercial workspace for Kogen</span>
+        </p>
+        <img class="studio-lockup" src="/brand/brand-studio-m1-lockup-light.svg" width="320" height="64" alt="kogen studio" />
+        <h1>Product Room, Lab, and Workshop in one workspace.</h1>
+        <p class="lead">
+          1 workspace per install, unlimited products and repositories, running local or self-hosted with BYOK provider keys and an offline Ed25519 license key.
+        </p>
+        <div class="actions">
+          <a class="button" href="#pricing">See pricing</a>
+          <a href="#licensing">Install and licensing</a>
+        </div>
+      </div>
+      <div class="studio-panel" aria-label="Workspace summary">
+        <p class="studio-panel-label">Studio install</p>
+        <pre><code>1 workspace per install
+products: unlimited
+repositories: unlimited
+mode: local or self-hosted BYOK
+license: offline Ed25519 key</code></pre>
+      </div>
+    </section>
+
+    <section class="studio-section" aria-labelledby="rooms-heading">
+      <div class="section-heading">
+        <h2 id="rooms-heading">Three rooms in one install</h2>
+        <p>Keep decisions, experiments, and delivery queues next to your repositories.</p>
+      </div>
+      <div class="studio-rooms">
+        <article class="studio-card">
+          <p class="studio-mono">01</p>
+          <h3>Product Room</h3>
+          <p>Decisions, specs, and feature framing kept grounded in your repository state.</p>
+        </article>
+        <article class="studio-card">
+          <p class="studio-mono">02</p>
+          <h3>Lab</h3>
+          <p>Experiments and comparisons run with your own provider keys before you commit to a direction.</p>
+        </article>
+        <article class="studio-card">
+          <p class="studio-mono">03</p>
+          <h3>Workshop</h3>
+          <p>Builds, verification runs, and independent review queues across unlimited products and repositories.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="studio-section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="section-heading">
+        <h2 id="pricing-heading">Pricing</h2>
+        <p>Annual license billed via Stripe Checkout by Optimum Tech, LLC. No usage markup on your provider keys.</p>
+      </div>
+      <div class="studio-tiers">
+        {tiers.map((tier) => (
+          <article class="studio-tier" id={`tier-${tier.id}`}>
+            <p class="studio-mono">{tier.meta}</p>
+            <h3>{tier.name}</h3>
+            <p class="studio-price">{tier.price}</p>
+            <p class="studio-tier-summary">{tier.summary}</p>
+            <ul class="studio-features">
+              {tier.features.map((item) => (
+                <li>{item}</li>
+              ))}
+            </ul>
+            <a
+              class={tier.primary ? 'button studio-cta' : 'studio-cta studio-cta-secondary'}
+              href={tier.href}
+              {...(isExternal(tier.href) ? { rel: 'noopener noreferrer' } : {})}
+            >
+              {tier.cta}
+            </a>
+          </article>
+        ))}
+      </div>
+      <div class="studio-policy">
+        <p>Up to 5 seats per workspace. Need more? Email almir@optimum.ba.</p>
+        <p>All sales are final. No refunds once your license key is issued.</p>
+      </div>
+    </section>
+
+    <section class="studio-section" id="licensing" aria-labelledby="licensing-heading">
+      <div class="studio-licensing">
+        <div>
+          <h2 id="licensing-heading">License delivery and install</h2>
+          <p>
+            After purchase, your offline Ed25519 license key is sent from <code>licenses@kogen.dev</code> (<code>Reply-To: almir@optimum.ba</code>). Place the key file on your Mac or Linux host and run Kogen Studio with your own BYOK provider keys.
+          </p>
+          <p>
+            Licensing verifies offline with no telemetry check-in required to run your workspace. Questions about licenses or billing go to <a href="mailto:almir@optimum.ba">almir@optimum.ba</a>.
+          </p>
+        </div>
+        <div class="studio-card studio-card-flat">
+          <p class="studio-mono">License record</p>
+          <dl class="studio-dl">
+            <div>
+              <dt>Issuer</dt>
+              <dd>Optimum Tech, LLC (Delaware)</dd>
+            </div>
+            <div>
+              <dt>Delivery sender</dt>
+              <dd><code>licenses@kogen.dev</code></dd>
+            </div>
+            <div>
+              <dt>Reply-To</dt>
+              <dd><code>almir@optimum.ba</code></dd>
+            </div>
+            <div>
+              <dt>Verification</dt>
+              <dd>Offline Ed25519 license key</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+</Base>
+
+<style>
+  .studio-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: 48px;
+    align-items: center;
+    padding: 64px 0 72px;
+  }
+
+  .studio-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 20px;
+  }
+
+  .studio-lockup {
+    width: 240px;
+    height: auto;
+    margin: 0 0 24px;
+  }
+
+  .studio-hero h1 {
+    font-size: clamp(34px, 4vw, 48px);
+    line-height: 1.12;
+    margin-bottom: 20px;
+  }
+
+  .studio-hero .lead {
+    font-size: 18px;
+    line-height: 1.55;
+    color: var(--muted);
+    max-width: 56ch;
+    margin: 0;
+  }
+
+  .studio-panel {
+    background: var(--foreground);
+    color: #FFFFFF;
+    border: 1px solid #2C303A;
+    border-radius: 8px;
+    padding: 24px;
+  }
+
+  .studio-panel-label {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--accent-dark);
+    margin: 0 0 12px;
+  }
+
+  .studio-panel pre {
+    margin: 0;
+    font-family: var(--font-mono);
+    font-size: 14px;
+    line-height: 1.65;
+    overflow-x: auto;
+    color: #FFFFFF;
+  }
+
+  .studio-section {
+    padding: 56px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .studio-mono {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0 0 12px;
+  }
+
+  .studio-rooms {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .studio-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+  }
+
+  .studio-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  .studio-card p:last-child {
+    margin-bottom: 0;
+    color: var(--muted);
+    font-size: 16px;
+  }
+
+  .studio-tiers {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+  }
+
+  .studio-tier {
+    display: flex;
+    flex-direction: column;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+  }
+
+  .studio-tier h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .studio-price {
+    font-family: var(--font-mono);
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0 0 12px;
+    color: var(--foreground);
+  }
+
+  .studio-tier-summary {
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--muted);
+    margin: 0 0 16px;
+  }
+
+  .studio-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--foreground);
+    flex-grow: 1;
+  }
+
+  .studio-features li {
+    padding: 6px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .studio-cta {
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+    border-radius: 6px;
+    padding: 12px 16px;
+    min-height: 46px;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .studio-cta-secondary {
+    display: inline-flex;
+    align-items: center;
+    background: var(--surface);
+    color: var(--foreground);
+    border: 1px solid var(--border);
+  }
+
+  .studio-cta-secondary:hover {
+    border-color: var(--foreground);
+    background: var(--background);
+  }
+
+  .studio-policy {
+    margin-top: 28px;
+    padding: 20px 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  .studio-policy p {
+    margin: 4px 0;
+  }
+
+  .studio-licensing {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+  }
+
+  .studio-licensing h2 {
+    margin-bottom: 16px;
+  }
+
+  .studio-licensing p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 0 16px;
+    max-width: 60ch;
+  }
+
+  .studio-licensing code {
+    font-family: var(--font-mono);
+    font-size: 0.88em;
+  }
+
+  .studio-dl {
+    margin: 0;
+    font-size: 15px;
+  }
+
+  .studio-dl > div {
+    padding: 10px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .studio-dl dt {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+
+  .studio-dl dd {
+    margin: 0;
+    color: var(--foreground);
+  }
+
+  @media (max-width: 1024px) {
+    .studio-tiers {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 800px) {
+    .studio-hero,
+    .studio-licensing,
+    .studio-rooms {
+      grid-template-columns: 1fr;
+    }
+
+    .studio-hero {
+      padding: 40px 0 48px;
+      gap: 32px;
+    }
+  }
+
+  @media (max-width: 560px) {
+    .studio-tiers {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
