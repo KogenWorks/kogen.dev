@@ -24,9 +24,9 @@ function wrapTitle(title: string, target = 21) {
 }
 
 export async function socialCard({ title, label, date }: { title: string; label: string; date?: string }) {
-  const [kit, wordmark] = await Promise.all([
-    readFile(resolve('public/brand/kogen-kit-black.svg')),
-    readFile(resolve('public/brand/kogen-wordmark-black.svg')),
+  const [mark, lockup] = await Promise.all([
+    readFile(resolve('public/brand/brand-kogen-m1-mark-light.svg')),
+    readFile(resolve('public/brand/brand-kogen-m1-lockup-light.svg')),
   ]);
   const lines = wrapTitle(title);
   const titleSize = lines.length > 2 ? 58 : 66;
@@ -36,13 +36,14 @@ export async function socialCard({ title, label, date }: { title: string; label:
   const footer = date ? `${date} · kogen.dev` : 'kogen.dev';
   const svg = `
     <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-      <rect width="1200" height="630" fill="#fff"/>
-      <image href="data:image/svg+xml;base64,${wordmark.toString('base64')}" x="72" y="56" width="142" height="49"/>
-      <text x="235" y="87" fill="#595959" font-family="Arial, sans-serif" font-size="23" letter-spacing="3">${escapeXml(label.toUpperCase())}</text>
-      <text x="72" y="232" fill="#171717" font-family="Arial, sans-serif" font-size="${titleSize}" font-weight="700" letter-spacing="-1.4">${titleLines}</text>
-      <text x="72" y="548" fill="#595959" font-family="Arial, sans-serif" font-size="23">${escapeXml(footer)}</text>
-      <image href="data:image/svg+xml;base64,${kit.toString('base64')}" x="818" y="130" width="306" height="316"/>
-      <path d="M72 586H1128" stroke="#d8d8d8" stroke-width="2"/>
+      <rect width="1200" height="630" fill="#FFFFFF"/>
+      <rect width="1200" height="8" fill="#CF4519"/>
+      <image href="data:image/svg+xml;base64,${lockup.toString('base64')}" x="72" y="54" width="180" height="48"/>
+      <text x="276" y="88" fill="#525866" font-family="Arial, sans-serif" font-size="23" letter-spacing="3">${escapeXml(label.toUpperCase())}</text>
+      <text x="72" y="232" fill="#16181D" font-family="Arial, sans-serif" font-size="${titleSize}" font-weight="700" letter-spacing="-1.4">${titleLines}</text>
+      <text x="72" y="548" fill="#525866" font-family="Arial, sans-serif" font-size="23">${escapeXml(footer)}</text>
+      <image href="data:image/svg+xml;base64,${mark.toString('base64')}" x="832" y="156" width="296" height="296"/>
+      <path d="M72 586H1128" stroke="#E3E1DC" stroke-width="2"/>
     </svg>`;
-  return sharp(Buffer.from(svg)).png().toBuffer();
+  return sharp(Buffer.from(svg)).png({ compressionLevel: 1 }).toBuffer();
 }

@@ -10,7 +10,7 @@ Feature: Social card brand images are read once per build
     When cache-social-card-brand-assets: I import src/lib/social-card.ts with brand file reads counted and render five cards with different titles at the same time
     Then cache-social-card-brand-assets: all five cards are 1200 by 630 PNG images
     And cache-social-card-brand-assets: no brand file has been read before the first card is rendered
-    And cache-social-card-brand-assets: public/brand/kogen-kit-black.svg was read exactly once and public/brand/kogen-wordmark-black.svg was read exactly once
+    And cache-social-card-brand-assets: public/brand/brand-kogen-m1-mark-light.svg was read exactly once and public/brand/brand-kogen-m1-lockup-light.svg was read exactly once
 
   Scenario: The cached values do not change the picture
     When cache-social-card-brand-assets: I run npm run build on a copy of the repository as it is and on a copy that uses the social card module from before this change
@@ -19,7 +19,7 @@ Feature: Social card brand images are read once per build
     And cache-social-card-brand-assets: those renders read each brand file at most once
 
   Scenario: A failed read is not remembered
-    When cache-social-card-brand-assets: I import src/lib/social-card.ts with the first read of public/brand/kogen-kit-black.svg failing and render a card, then render it again twice
+    When cache-social-card-brand-assets: I import src/lib/social-card.ts with the first read of public/brand/brand-kogen-m1-mark-light.svg failing and render a card, then render it again twice
     Then cache-social-card-brand-assets: the first render is rejected
     And cache-social-card-brand-assets: the second render returns a valid 1200 by 630 PNG
     And cache-social-card-brand-assets: the third render succeeds without reading either brand file again

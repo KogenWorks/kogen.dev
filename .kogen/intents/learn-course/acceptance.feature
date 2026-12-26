@@ -38,11 +38,11 @@ Feature: Kogen Learn page
       | meta[property=og:title]      | content | Learn — Kogen                                                                                                       |
       | meta[property=og:description] | content | Build and ship real applications with coding agents in Vibe Coding for Adults, a practical course by Almir Sarajčić. |
       | meta[property=og:url]        | content | https://kogen.dev/learn/                                                                                            |
-      | meta[property=og:image]      | content | https://kogen.dev/og.png                                                                                            |
+      | meta[property=og:image]      | content | https://kogen.dev/brand/brand-kogen-m1-og.png                                                                       |
       | meta[name=twitter:card]      | content | summary_large_image                                                                                                 |
       | meta[name=twitter:title]     | content | Learn — Kogen                                                                                                       |
       | meta[name=twitter:description] | content | Build and ship real applications with coding agents in Vibe Coding for Adults, a practical course by Almir Sarajčić. |
-      | meta[name=twitter:image]     | content | https://kogen.dev/og.png                                                                                            |
+      | meta[name=twitter:image]     | content | https://kogen.dev/brand/brand-kogen-m1-og.png                                                                       |
       | meta[name=robots]            | content | index, follow                                                                                                       |
       | link[rel=alternate]          | href    | https://kogen.dev/learn.md                                                                                          |
 

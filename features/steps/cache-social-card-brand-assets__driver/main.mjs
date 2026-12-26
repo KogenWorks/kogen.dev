@@ -10,7 +10,7 @@ import { resolve } from 'node:path';
 import sharp from 'sharp';
 
 const [mode, modulePath] = process.argv.slice(2);
-const BRAND = { kit: 'public/brand/kogen-kit-black.svg', wordmark: 'public/brand/kogen-wordmark-black.svg' };
+const BRAND = { kit: 'public/brand/brand-kogen-m1-mark-light.svg', wordmark: 'public/brand/brand-kogen-m1-lockup-light.svg' };
 const counts = { kit: 0, wordmark: 0 };
 let failNextKitRead = mode === 'failfirst';
 

@@ -12,8 +12,8 @@ const P = 'cache-social-card-brand-assets';
 const MODULE = 'src/lib/social-card.ts';
 const BASELINE = '.kogen/intents/cache-social-card-brand-assets/baseline-social-card.ts';
 const DRIVER = 'features/steps/cache-social-card-brand-assets__driver/main.mjs';
-const KIT = 'public/brand/kogen-kit-black.svg';
-const WORDMARK = 'public/brand/kogen-wordmark-black.svg';
+const KIT = 'public/brand/brand-kogen-m1-mark-light.svg';
+const WORDMARK = 'public/brand/brand-kogen-m1-lockup-light.svg';
 const READ_CALL = /\b(?:readFile|readFileSync|createReadStream|openSync|open|readSync)\s*\(/;
 
 const SOCIAL_DIRS = ['dist/notes/social', 'dist/announcements/social'];
@@ -123,8 +123,8 @@ Then('cache-social-card-brand-assets: the exported card-rendering function body 
 Then('cache-social-card-brand-assets: the module reads both brand files outside that function', function () {
   const { rest } = splitRenderer(this.source);
   assert.ok(READ_CALL.test(rest), `${P}: ${MODULE} has no file read call outside socialCard`);
-  assert.ok(rest.includes('kogen-kit-black.svg'), `${P}: ${MODULE} does not read ${KIT} outside socialCard`);
-  assert.ok(rest.includes('kogen-wordmark-black.svg'), `${P}: ${MODULE} does not read ${WORDMARK} outside socialCard`);
+  assert.ok(rest.includes('brand-kogen-m1-mark-light.svg'), `${P}: ${MODULE} does not read ${KIT} outside socialCard`);
+  assert.ok(rest.includes('brand-kogen-m1-lockup-light.svg'), `${P}: ${MODULE} does not read ${WORDMARK} outside socialCard`);
 });
 
 When('cache-social-card-brand-assets: I import src\\/lib\\/social-card.ts with brand file reads counted and render five cards with different titles at the same time', function () {
@@ -140,11 +140,11 @@ Then('cache-social-card-brand-assets: all five cards are 1200 by 630 PNG images'
   for (const png of this.run.pngs) assert.deepEqual(png, { format: 'png', width: 1200, height: 630 }, `${P}: unexpected card image ${JSON.stringify(png)}`);
 });
 
-Then('cache-social-card-brand-assets: public\\/brand\\/kogen-kit-black.svg was read exactly once and public\\/brand\\/kogen-wordmark-black.svg was read exactly once', function () {
+Then('cache-social-card-brand-assets: public\\/brand\\/brand-kogen-m1-mark-light.svg was read exactly once and public\\/brand\\/brand-kogen-m1-lockup-light.svg was read exactly once', function () {
   assert.deepEqual(this.run.final, { kit: 1, wordmark: 1 }, `${P}: reads of ${KIT} (kit) and ${WORDMARK} (wordmark) while rendering five concurrent cards`);
 });
 
-When('cache-social-card-brand-assets: I import src\\/lib\\/social-card.ts with the first read of public\\/brand\\/kogen-kit-black.svg failing and render a card, then render it again twice', function () {
+When('cache-social-card-brand-assets: I import src\\/lib\\/social-card.ts with the first read of public\\/brand\\/brand-kogen-m1-mark-light.svg failing and render a card, then render it again twice', function () {
   this.run = runDriver('failfirst', MODULE);
 });
 
