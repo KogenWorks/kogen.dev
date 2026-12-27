@@ -1,0 +1,32 @@
+Feature: Studio page
+
+  Scenario: STUD-1 prices
+    Then the /studio/ cards show these prices and no other dollar amount
+      | card     | price  |
+      | founding | $99/yr |
+      | solo     | $199/yr |
+      | team     | $499/yr |
+      | setup    | $1,500 |
+
+  Scenario: STUD-2 seats and refunds
+    Then /studio/ says these sentences
+      | sentence |
+      | Up to 5 seats per workspace. Need more? Email almir@optimum.ba. |
+      | All sales are final. No refunds once your license key is issued. |
+
+  Scenario: STUD-3 license addresses
+    Then the license delivery text and record on /studio/ name
+      | address |
+      | licenses@kogen.dev |
+      | almir@optimum.ba |
+
+  Scenario: STUD-4 configured checkout links
+    Then configured checkout variables become the card links
+      | card     |
+      | founding |
+      | solo     |
+      | team     |
+      | setup    |
+
+  Scenario: STUD-5 mail fallback
+    Then unset or blank checkout variables give each card a mail link to "almir@optimum.ba"

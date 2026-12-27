@@ -1,0 +1,33 @@
+{
+  "deferred": "The 23 files added under spec/ by lab/living-spec total 98,430 bytes, exceeding Shape's 8-file and 65,536-byte limit for a correct implementation overlay.",
+  "unproven": [
+    {
+      "scenario": "Executable spec runner passes offline",
+      "needs": ".kogen/project.yaml"
+    },
+    {
+      "scenario": "Spec runner writes only inside its own temporary directory",
+      "needs": ".kogen/project.yaml"
+    },
+    {
+      "scenario": "Spec runner rejects malformed or incomplete specifications",
+      "needs": ".kogen/project.yaml"
+    },
+    {
+      "scenario": "Spec runner fails on a broken assertion",
+      "needs": ".kogen/project.yaml"
+    },
+    {
+      "scenario": "Spec README explains why no Quint model is used",
+      "needs": ".kogen/project.yaml"
+    },
+    {
+      "scenario": "Five prose files and 54 Gherkin scenarios exist",
+      "needs": ".kogen/project.yaml"
+    },
+    {
+      "scenario": "Project configuration registers the spec check",
+      "needs": ".kogen/project.yaml"
+    }
+  ]
+}
