@@ -44,3 +44,8 @@ Feature: Studio page
 
   Scenario: STUD-8 how a buyer gets Studio
     Then the license delivery text on /studio/ says how to get the program
+
+  Scenario: STUD-9 requirements
+    Then /studio/ says these sentences
+      | sentence |
+      | Requirements: macOS 15 or later on Apple silicon, or Linux x86_64 with glibc 2.39 or later; PostgreSQL 18; used from a coding agent over MCP or from the command line. |

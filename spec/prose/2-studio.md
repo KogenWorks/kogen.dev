@@ -23,3 +23,6 @@ Clicking `Buy Solo` checks `https://fulfillment.optimum.ba/studio/founding` live
 
 ## STUD-8 How a buyer gets Studio
 `/studio/` says in the license delivery section: "The license mail contains the download commands. Your license is also your download credential at fulfillment.optimum.ba, and each release archive holds INSTALL.md with the install steps."
+
+## STUD-9 Requirements
+The pricing section of `/studio/` says: "Requirements: macOS 15 or later on Apple silicon, or Linux x86_64 with glibc 2.39 or later; PostgreSQL 18; used from a coding agent over MCP or from the command line."
