@@ -7,6 +7,8 @@ import { code, providers, sha } from '../lib/fixtures.mjs';
 import { allEntries, dateLabel, published } from '../lib/entries.mjs';
 
 const origin = 'https://kogen.dev';
+const commercialRoute = '/studio/';
+const apacheLicense = 'https://www.apache.org/licenses/LICENSE-2.0';
 const content = (page, attribute, name) => {
   const found = page.all('meta').filter(node => node.getAttribute(attribute) === name);
   assert.equal(found.length, 1, `one ${name}`);
@@ -86,7 +88,8 @@ export default [
     assert.equal(links(page, 'canonical').map(node => node.getAttribute('href')).join(), origin + route, route);
     assert.equal(content(page, 'property', 'og:url'), origin + route, route);
     assert.equal(content(page, 'name', 'robots'), 'index, follow', route);
-    assert.equal(links(page, 'icon').map(node => node.getAttribute('href')).join(), '/brand/brand-kogen-m1-favicon.svg', route);
+    const favicon = route === commercialRoute ? '/brand/brand-studio-m1-favicon.svg' : '/brand/brand-kogen-m1-favicon.svg';
+    assert.equal(links(page, 'icon').map(node => node.getAttribute('href')).join(), favicon, route);
     const alternate = type => links(page, 'alternate').filter(node => node.getAttribute('type') === type).map(node => node.getAttribute('href')).join();
     assert.equal(alternate('application/rss+xml'), `${origin}/rss.xml`, route);
     assert.equal(alternate('text/markdown'), origin + (route === '/' ? '/index.md' : `${route.slice(0, -1)}.md`), route);
@@ -110,10 +113,14 @@ export default [
     assert.equal(header.one('a.brand').all('img').length, 1, route);
     assert.deepEqual(anchors(header.all('nav a')), records(rows).map(row => [row.label, row.href]), route);
   })],
-  [/^every published page has the footer links$/, (context, match, rows) => eachPage((page, route) => {
-    const expected = records(rows);
-    const found = anchors(page.one('footer').all('a')).filter(([, href]) => href !== 'https://almirsarajcic.com');
+  [/^every published page has the footer links, with "(.+)" in place of the license link on \/studio\/$/, (context, [, notice], rows) => eachPage((page, route) => {
+    const commercial = route === commercialRoute;
+    const expected = records(rows).filter(row => !commercial || row.href !== apacheLicense);
+    const footer = page.one('footer');
+    const found = anchors(footer.all('a')).filter(([, href]) => href !== 'https://almirsarajcic.com');
     assert.deepEqual(found.map(([label, href], i) => [expected[i]?.label && label, href]), expected.map(row => [row.label, row.href]), route);
+    assert.equal(footer.all('p').some(node => node.text === notice), commercial, route);
+    assert.equal(footer.text.includes('Licensed under Apache 2.0'), !commercial, route);
   })],
   [/^every article code block and the homepage start prompt copy their own code$/, async () => {
     const built = await site();

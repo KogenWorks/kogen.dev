@@ -29,7 +29,7 @@ Feature: Pages
       | Announcements | /announcements/ |
       | Origins       | /origins/       |
       | Studio        | /studio/        |
-    And every published page has the footer links
+    And every published page has the footer links, with "Commercial license" in place of the license link on /studio/
       | label               | href                                       |
       | almir@optimum.ba    | mailto:almir@optimum.ba                    |
       | Bench               | https://bench.kogen.dev                    |
