@@ -137,6 +137,12 @@ export default [
     }
     assert.ok(delivery.all('a').some(node => node.getAttribute('href') === 'mailto:almir@optimum.ba'));
   }],
+  [/^the license delivery text on \/studio\/ says how to get the program$/, async () => {
+    const section = (await studio()).one('#licensing');
+    const paragraphs = section.one('.studio-licensing').childNodes.filter(node => typeof node !== 'string')[0].all('p');
+    assert.equal(paragraphs[1].text, 'The license mail contains the download commands. Your license is also your download credential at fulfillment.optimum.ba, and each release archive holds INSTALL.md with the install steps.');
+    assert.ok(paragraphs[1].childNodes.every(node => typeof node === 'string'));
+  }],
   [/^configured checkout variables become the card links$/, async (context, match, rows) => {
     const built = await site('preview');
     const page = built.page('/studio/');

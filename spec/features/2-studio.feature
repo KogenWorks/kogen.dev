@@ -41,3 +41,6 @@ Feature: Studio page
 
   Scenario: STUD-7 live Buy Solo resolution
     Then clicking Buy Solo resolves founding availability live
+
+  Scenario: STUD-8 how a buyer gets Studio
+    Then the license delivery text on /studio/ says how to get the program

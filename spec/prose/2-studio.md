@@ -20,3 +20,6 @@ When `https://fulfillment.optimum.ba/studio/founding` reports `available` true, 
 
 ## STUD-7 Live Buy Solo resolution
 Clicking `Buy Solo` checks `https://fulfillment.optimum.ba/studio/founding` live so a buyer clicking from an open tab reaches `PUBLIC_STUDIO_CHECKOUT_SOLO_URL` when founding has closed or failed, and `PUBLIC_STUDIO_CHECKOUT_FOUNDING_URL` while founding remains open.
+
+## STUD-8 How a buyer gets Studio
+`/studio/` says in the license delivery section: "The license mail contains the download commands. Your license is also your download credential at fulfillment.optimum.ba, and each release archive holds INSTALL.md with the install steps."
