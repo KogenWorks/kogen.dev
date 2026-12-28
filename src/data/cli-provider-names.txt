@@ -1,6 +1,5 @@
-chatgpt
-supergrok
-opencode-go
-anthropic
-claude-code
-openai-compatible
+ChatGPT through Kogen Loop
+Claude through Kogen Loop
+Claude through Claude Code
+Gemini through Antigravity
+Claude through Antigravity

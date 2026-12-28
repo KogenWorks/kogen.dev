@@ -1,12 +1,12 @@
 {
   "providers": [
     {
-      "name": "chatgpt",
+      "name": "ChatGPT through Kogen Loop",
       "account": "ChatGPT subscription",
       "kind": "built in",
       "instructions": {
         "label": "ChatGPT setup",
-        "href": "/get-started/"
+        "href": "/get-started/#chatgpt"
       },
       "roles": {
         "shape": {
@@ -30,52 +30,12 @@
       }
     },
     {
-      "name": "supergrok",
-      "account": "SuperGrok subscription",
-      "kind": "built in",
-      "instructions": {
-        "label": "SuperGrok setup",
-        "href": "/get-started/"
-      },
-      "roles": {
-        "shape": {
-          "state": "configurable"
-        },
-        "build": {
-          "state": "configurable"
-        },
-        "review": {
-          "state": "configurable"
-        }
-      }
-    },
-    {
-      "name": "opencode-go",
-      "account": "OpenCode Go workspace key",
-      "kind": "built in",
-      "instructions": {
-        "label": "OpenCode Go setup",
-        "href": "/get-started/"
-      },
-      "roles": {
-        "shape": {
-          "state": "configurable"
-        },
-        "build": {
-          "state": "configurable"
-        },
-        "review": {
-          "state": "configurable"
-        }
-      }
-    },
-    {
-      "name": "anthropic",
+      "name": "Claude through Kogen Loop",
       "account": "Anthropic API key",
       "kind": "built in",
       "instructions": {
         "label": "Anthropic API key setup",
-        "href": "/get-started/"
+        "href": "/get-started/#claude-api-key"
       },
       "roles": {
         "shape": {
@@ -93,32 +53,70 @@
       }
     },
     {
-      "name": "claude-code",
+      "name": "Claude through Claude Code",
       "account": "Claude subscription",
       "kind": "built in",
       "instructions": {
         "label": "Claude subscription setup",
-        "href": "/get-started/"
+        "href": "/get-started/#claude-subscription"
       },
       "roles": {
         "shape": {
-          "state": "configurable"
+          "state": "connection tested",
+          "model": "claude-sonnet-5-6",
+          "effort": "high",
+          "date": "2026-12-28"
         },
         "build": {
-          "state": "configurable"
+          "state": "connection tested",
+          "model": "claude-sonnet-5-6",
+          "effort": "high",
+          "date": "2026-12-28"
         },
         "review": {
-          "state": "configurable"
+          "state": "connection tested",
+          "model": "claude-sonnet-5-6",
+          "effort": "high",
+          "date": "2026-12-28"
         }
       }
     },
     {
-      "name": "openai-compatible",
-      "account": "Endpoint base URL and API key",
-      "kind": "custom endpoint",
+      "name": "Gemini through Antigravity",
+      "account": "Antigravity sign-in (agy)",
+      "kind": "built in",
       "instructions": {
-        "label": "QwenCloud setup",
-        "href": "/get-started/#qwencloud"
+        "label": "Antigravity setup",
+        "href": "/get-started/#antigravity"
+      },
+      "roles": {
+        "shape": {
+          "state": "connection tested",
+          "model": "gemini-4-neon",
+          "effort": "medium",
+          "date": "2026-12-28"
+        },
+        "build": {
+          "state": "connection tested",
+          "model": "gemini-4-neon",
+          "effort": "medium",
+          "date": "2026-12-28"
+        },
+        "review": {
+          "state": "connection tested",
+          "model": "gemini-helium",
+          "effort": "high",
+          "date": "2026-12-28"
+        }
+      }
+    },
+    {
+      "name": "Claude through Antigravity",
+      "account": "Antigravity sign-in (agy)",
+      "kind": "built in",
+      "instructions": {
+        "label": "Antigravity setup",
+        "href": "/get-started/#antigravity"
       },
       "roles": {
         "shape": {
@@ -126,9 +124,9 @@
         },
         "build": {
           "state": "connection tested",
-          "model": "qwen4-max",
+          "model": "claude-sonnet-5-5",
           "effort": "medium",
-          "date": "2026-11-18"
+          "date": "2026-12-28"
         },
         "review": {
           "state": "configurable"

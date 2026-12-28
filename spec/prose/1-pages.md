@@ -25,7 +25,7 @@ The build has a `404.html` with robots `noindex, nofollow` and a link to `/`.
 The homepage lists the five newest published notes, newest first, each with its UTC date and its title linked to the note.
 
 ## PAGE-9 Provider table
-`/providers/` has one row per entry of `src/data/providers.json`, in file order: name, account, the state of the Shape, Build and Review roles, kind, and the instructions link with its label. A role verified state adds its model and effort and links its `record` path under `https://github.com/KogenWorks/kogen/blob/main/`, a connection tested state adds its model, effort and date, and configurable and connection tested roles show no evidence link.
+`/providers/` has one row per entry of `src/data/providers.json`, in file order: route name (for example "Claude through Claude Code"), account, the state of the Shape, Build and Review roles, kind, and the instructions link with its label. A role verified state adds its model and effort and links its `record` path under `https://github.com/KogenWorks/kogen/blob/main/`, a connection tested state adds its model, effort and date, and configurable and connection tested roles show no evidence link.
 
 ## PAGE-10 Contact address
 `/contact/` and `/privacy/` link `mailto:almir@optimum.ba` in their main content.
