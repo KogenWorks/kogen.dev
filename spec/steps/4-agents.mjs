@@ -64,6 +64,9 @@ export default [
       assert.ok(found.includes(directive), `${header} ${directive}`);
     }
   }],
+  [/^\/\.well-known\/security\.txt holds exactly these lines$/, async (context, match, rows) => {
+    assert.deepEqual((await site()).read('.well-known/security.txt').trim().split('\n'), records(rows).map(row => row.line));
+  }],
   [/^requests for HTML keep their conditional headers$/, async (context, match, rows) => {
     const conditions = { 'If-None-Match': '"a"', 'If-Modified-Since': validators['Last-Modified'], Range: 'bytes=0-1', 'If-Range': '"a"' };
     for (const { accept } of records(rows)) {

@@ -149,3 +149,10 @@ Feature: Agents, redirects and Markdown
       | text/html        |
       | */*              |
       | text/markdown;q=0 |
+
+  Scenario: AGNT-18 security contact
+    Then /.well-known/security.txt holds exactly these lines
+      | line                                |
+      | Contact: mailto:almir@optimum.ba    |
+      | Expires: 2027-12-31T23:59:59Z       |
+      | Preferred-Languages: en             |

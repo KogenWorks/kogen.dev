@@ -35,6 +35,7 @@ Feature: Notes and announcements
       | /about/         |
       | /contact/       |
       | /privacy/       |
+      | /terms/         |
 
   Scenario: CONT-9 embedded posts
     Then every embedded post in the repository content is saved

@@ -50,3 +50,6 @@ The build's `_headers` gives `/*` the header `Strict-Transport-Security: max-age
 
 ## AGNT-17 HTML requests keep their conditions
 A request that does not get Markdown is passed on to the page with its `If-None-Match`, `If-Modified-Since`, `Range` and `If-Range` headers unchanged.
+
+## AGNT-18 Security contact
+`/.well-known/security.txt` (RFC 9116) holds exactly the lines `Contact: mailto:almir@optimum.ba`, `Expires: 2027-12-31T23:59:59Z` and `Preferred-Languages: en`.

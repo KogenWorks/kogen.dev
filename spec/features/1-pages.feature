@@ -14,6 +14,7 @@ Feature: Pages
       | /about/         |
       | /contact/       |
       | /privacy/       |
+      | /terms/         |
     And every published page has a complete head
 
   Scenario: PAGE-2 social cards
@@ -36,6 +37,7 @@ Feature: Pages
       | About               | /about/                                    |
       | Contact             | /contact/                                  |
       | Privacy             | /privacy/                                  |
+      | Terms               | /terms/                                    |
       | Studio              | /studio/                                   |
       |                     | https://www.apache.org/licenses/LICENSE-2.0 |
 
@@ -53,6 +55,7 @@ Feature: Pages
       | /about/   |
       | /contact/ |
       | /privacy/ |
+      | /terms/   |
       | /404.html |
     And every other page loads Plausible only on these hosts
       | host          | loads |
