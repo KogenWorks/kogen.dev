@@ -2,11 +2,10 @@ Feature: Studio page
 
   Scenario: STUD-1 prices
     Then the /studio/ cards show these prices and no other dollar amount
-      | card     | price  |
-      | founding | $99/yr |
-      | solo     | $199/yr |
-      | team     | $499/yr |
-      | setup    | $1,500 |
+      | card  | price   |
+      | solo  | $199/yr |
+      | team  | $499/yr |
+      | setup | $1,500  |
 
   Scenario: STUD-2 seats and refunds
     Then /studio/ says these sentences
@@ -22,11 +21,23 @@ Feature: Studio page
 
   Scenario: STUD-4 configured checkout links
     Then configured checkout variables become the card links
-      | card     |
-      | founding |
-      | solo     |
-      | team     |
-      | setup    |
+      | card  |
+      | solo  |
+      | team  |
+      | setup |
 
   Scenario: STUD-5 mail fallback
     Then unset or blank checkout variables give each card a mail link to "almir@optimum.ba"
+
+  Scenario: STUD-6 founding offer and fallback
+    Then /studio/ shows the founding offer only when fulfillment reports available
+      | case        |
+      | open        |
+      | closed      |
+      | unreachable |
+      | timeout     |
+      | non-200     |
+      | invalid     |
+
+  Scenario: STUD-7 live Buy Solo resolution
+    Then clicking Buy Solo resolves founding availability live

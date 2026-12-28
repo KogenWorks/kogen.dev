@@ -10,23 +10,6 @@ const isExternal = (href: string) => /^https?:\/\//.test(href);
 
 const tiers = [
   {
-    id: 'founding',
-    name: 'Founding / Early Access',
-    price: '$99/yr',
-    meta: 'First 20 buyers',
-    summary: 'Local BYOK workspace with 1 seat, unlimited products and repositories.',
-    features: [
-      '1 workspace per install',
-      'Unlimited products and repositories',
-      'Local BYOK provider keys',
-      '1 seat included',
-      'Offline Ed25519 license key',
-    ],
-    cta: 'Buy Founding',
-    href: checkoutUrl(import.meta.env.PUBLIC_STUDIO_CHECKOUT_FOUNDING_URL, 'Kogen Studio - Founding / Early Access ($99/yr)'),
-    primary: true,
-  },
-  {
     id: 'solo',
     name: 'Solo',
     price: '$199/yr',
@@ -41,6 +24,7 @@ const tiers = [
     ],
     cta: 'Buy Solo',
     href: checkoutUrl(import.meta.env.PUBLIC_STUDIO_CHECKOUT_SOLO_URL, 'Kogen Studio - Solo ($199/yr)'),
+    foundingHref: checkoutUrl(import.meta.env.PUBLIC_STUDIO_CHECKOUT_FOUNDING_URL, 'Kogen Studio - Solo ($99/yr)'),
     primary: true,
   },
   {
@@ -156,6 +140,7 @@ license: offline Ed25519 key</code></pre>
             <a
               class={tier.primary ? 'button studio-cta' : 'studio-cta studio-cta-secondary'}
               href={tier.href}
+              {...(tier.foundingHref ? { 'data-founding-href': tier.foundingHref, 'data-solo-href': tier.href } : {})}
               {...(isExternal(tier.href) ? { rel: 'noopener noreferrer' } : {})}
             >
               {tier.cta}
@@ -204,6 +189,112 @@ license: offline Ed25519 key</code></pre>
       </div>
     </section>
   </main>
+  <script is:inline id="studio-founding">
+    (function () {
+      if (typeof fetch !== 'function') return;
+      var card = document.querySelectorAll('#tier-solo')[0];
+      if (!card) return;
+      var price = card.querySelector('.studio-price');
+      var summary = card.querySelector('.studio-tier-summary');
+      var cta = card.querySelector('a.studio-cta');
+      if (!price || !summary || !cta) return;
+      var foundingHref = cta.getAttribute('data-founding-href');
+      var soloHref = cta.getAttribute('data-solo-href');
+      if (!foundingHref || !soloHref) return;
+      var endpoint = 'https://fulfillment.optimum.ba/studio/founding';
+      var sublineText = 'Founding price for the first 20 buyers ($199/yr after)';
+      var timeoutMs = 4000;
+      var resolving = false;
+
+      function setLink(href) {
+        cta.setAttribute('href', href);
+        if (/^https?:\/\//.test(href)) {
+          cta.setAttribute('rel', 'noopener noreferrer');
+        } else if (typeof cta.removeAttribute === 'function') {
+          cta.removeAttribute('rel');
+        }
+      }
+
+      function applyFounding(open) {
+        var existing = card.querySelector('.studio-founding-note');
+        if (open) {
+          price.textContent = '$99/yr ';
+          var was = document.createElement('del');
+          was.className = 'studio-price-was';
+          was.textContent = '$199/yr';
+          price.appendChild(was);
+          if (!existing) {
+            var note = document.createElement('p');
+            note.className = 'studio-founding-note';
+            note.textContent = sublineText;
+            card.insertBefore(note, summary);
+          }
+          setLink(foundingHref);
+        } else {
+          price.textContent = '$199/yr';
+          if (existing && existing.parentNode) {
+            existing.parentNode.removeChild(existing);
+          }
+          setLink(soloHref);
+        }
+      }
+
+      function checkFounding() {
+        var controller = typeof AbortController === 'function' ? new AbortController() : null;
+        var timer;
+        var options = { cache: 'no-store', headers: { Accept: 'application/json' } };
+        if (controller) options.signal = controller.signal;
+        var request = Promise.resolve().then(function () {
+          return fetch(endpoint, options);
+        });
+        var timeout = new Promise(function (_, reject) {
+          timer = setTimeout(function () {
+            if (controller) controller.abort();
+            reject(new Error('timeout'));
+          }, timeoutMs);
+        });
+        return Promise.race([request, timeout])
+          .then(function (response) {
+            if (!response || response.status !== 200) return false;
+            return response.json().then(function (data) {
+              return Boolean(data && data.available === true);
+            });
+          })
+          .catch(function () {
+            return false;
+          })
+          .finally(function () {
+            if (typeof clearTimeout === 'function' && timer !== undefined) clearTimeout(timer);
+          });
+      }
+
+      checkFounding().then(function (open) {
+        if (!resolving) applyFounding(open);
+      });
+
+      cta.addEventListener('click', function (event) {
+        if (event && (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || (typeof event.button === 'number' && event.button !== 0))) {
+          return;
+        }
+        if (event && typeof event.preventDefault === 'function') event.preventDefault();
+        if (resolving) return;
+        resolving = true;
+        return checkFounding()
+          .then(function (open) {
+            applyFounding(open);
+            var target = open ? foundingHref : soloHref;
+            if (location && typeof location.assign === 'function') {
+              location.assign(target);
+            } else if (location) {
+              location.href = target;
+            }
+          })
+          .finally(function () {
+            resolving = false;
+          });
+      });
+    })();
+  </script>
 </Base>
 
 <style>
@@ -301,7 +392,7 @@ license: offline Ed25519 key</code></pre>
 
   .studio-tiers {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
     align-items: stretch;
   }
@@ -327,6 +418,21 @@ license: offline Ed25519 key</code></pre>
     line-height: 1.2;
     margin: 0 0 12px;
     color: var(--foreground);
+  }
+
+  .studio-tier :global(.studio-price-was) {
+    color: var(--muted);
+    font-size: 18px;
+    margin-left: 8px;
+    text-decoration: line-through;
+  }
+
+  .studio-tier :global(.studio-founding-note) {
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--accent);
+    margin: -4px 0 12px;
+    font-weight: 500;
   }
 
   .studio-tier-summary {
@@ -435,28 +541,17 @@ license: offline Ed25519 key</code></pre>
     color: var(--foreground);
   }
 
-  @media (max-width: 1024px) {
-    .studio-tiers {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-
   @media (max-width: 800px) {
     .studio-hero,
     .studio-licensing,
-    .studio-rooms {
+    .studio-rooms,
+    .studio-tiers {
       grid-template-columns: 1fr;
     }
 
     .studio-hero {
       padding: 40px 0 48px;
       gap: 32px;
-    }
-  }
-
-  @media (max-width: 560px) {
-    .studio-tiers {
-      grid-template-columns: 1fr;
     }
   }
 </style>
