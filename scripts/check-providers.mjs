@@ -31,7 +31,6 @@ for (const name of repeated(names)) {
   problems.push(`CLI provider name ${name} is listed more than once in ${namesPath}`);
 }
 const states = ['configurable', 'connection tested', 'role verified'];
-const evidencePrefix = 'https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/';
 const filled = (value) => typeof value === 'string' && value.trim() !== '';
 const calendarDate = (value) => {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
@@ -72,7 +71,6 @@ for (const provider of providers) {
       continue;
     }
     if (!states.includes(entry.state)) problems.push(`${where} has no valid state`);
-    if (!filled(entry.evidence) || !entry.evidence.startsWith(evidencePrefix)) problems.push(`${where} has no evidence link`);
     if (entry.state === 'role verified') {
       for (const field of ['model', 'effort', 'record']) {
         if (!filled(entry[field])) problems.push(`${where} is role verified without ${field}`);

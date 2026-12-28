@@ -41,7 +41,7 @@ for (const list of Object.values(drafts)) {
 
 const roles = prefix => Object.fromEntries(['shape', 'build', 'review'].map((role, i) => {
   const state = ['role verified', 'connection tested', 'configurable'][(i + prefix) % 3];
-  return [role, { state, model: `model-${prefix}-${role}`, effort: `effort-${prefix}-${role}`, date: `2020-0${prefix + 1}-0${i + 1}`, record: 'record', evidence: `https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/${prefix}-${role}` }];
+  return [role, { state, model: `model-${prefix}-${role}`, effort: `effort-${prefix}-${role}`, date: `2020-0${prefix + 1}-0${i + 1}`, record: 'record' }];
 }));
 
 export const providers = [0, 1, 2].map(i => ({

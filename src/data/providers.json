@@ -13,22 +13,19 @@
           "state": "role verified",
           "model": "gpt-6.1-sol",
           "effort": "high",
-          "record": "spec/reference/model-family-qualification.md",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "record": "spec/reference/model-family-qualification.md"
         },
         "build": {
           "state": "role verified",
           "model": "gpt-6.1-sol",
           "effort": "medium",
-          "record": "spec/reference/model-family-qualification.md",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "record": "spec/reference/model-family-qualification.md"
         },
         "review": {
           "state": "role verified",
           "model": "gpt-6.1-sol",
           "effort": "high",
-          "record": "spec/reference/model-family-qualification.md",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "record": "spec/reference/model-family-qualification.md"
         }
       }
     },
@@ -42,16 +39,13 @@
       },
       "roles": {
         "shape": {
-          "state": "configurable",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "state": "configurable"
         },
         "build": {
-          "state": "configurable",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "state": "configurable"
         },
         "review": {
-          "state": "configurable",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "state": "configurable"
         }
       }
     },
@@ -65,16 +59,13 @@
       },
       "roles": {
         "shape": {
-          "state": "configurable",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "state": "configurable"
         },
         "build": {
-          "state": "configurable",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "state": "configurable"
         },
         "review": {
-          "state": "configurable",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "state": "configurable"
         }
       }
     },
@@ -88,19 +79,16 @@
       },
       "roles": {
         "shape": {
-          "state": "configurable",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "state": "configurable"
         },
         "build": {
-          "state": "configurable",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "state": "configurable"
         },
         "review": {
           "state": "role verified",
           "model": "claude-sonnet-5-5",
           "effort": "medium",
-          "record": "spec/reference/model-family-qualification.md",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "record": "spec/reference/model-family-qualification.md"
         }
       }
     },
@@ -114,16 +102,13 @@
       },
       "roles": {
         "shape": {
-          "state": "configurable",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "state": "configurable"
         },
         "build": {
-          "state": "configurable",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "state": "configurable"
         },
         "review": {
-          "state": "configurable",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "state": "configurable"
         }
       }
     },
@@ -137,19 +122,16 @@
       },
       "roles": {
         "shape": {
-          "state": "configurable",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "state": "configurable"
         },
         "build": {
           "state": "connection tested",
           "model": "qwen4-max",
           "effort": "medium",
-          "date": "2026-11-18",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/qwen-build-vs-sonnet-20261118"
+          "date": "2026-11-18"
         },
         "review": {
-          "state": "configurable",
-          "evidence": "https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/providers-role-screen-20261120"
+          "state": "configurable"
         }
       }
     }

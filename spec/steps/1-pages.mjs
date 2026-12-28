@@ -172,9 +172,16 @@ export default [
       for (const [j, key] of ['shape', 'build', 'review'].entries()) {
         const role = provider.roles[key];
         const detail = role.state === 'role verified' ? ` (${role.model}, ${role.effort})` : role.state === 'connection tested' ? ` (${role.model}, ${role.effort}, ${role.date})` : '';
-        const link = items[j].one('a');
-        assert.equal(link.getAttribute('href'), role.evidence);
-        assert.equal(items[j].text.slice(0, -link.text.length).trim(), `${key[0].toUpperCase()}${key.slice(1)}: ${role.state}${detail}`);
+        const expected = `${key[0].toUpperCase()}${key.slice(1)}: ${role.state}${detail}`;
+        const links = items[j].all('a');
+        if (role.state === 'role verified') {
+          assert.equal(links.length, 1);
+          assert.equal(links[0].getAttribute('href'), `https://github.com/KogenWorks/kogen/blob/main/${role.record}`);
+          assert.equal(items[j].text.slice(0, -links[0].text.length).trim(), expected);
+        } else {
+          assert.equal(links.length, 0);
+          assert.equal(items[j].text.trim(), expected);
+        }
       }
     }
   }],

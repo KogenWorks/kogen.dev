@@ -65,13 +65,12 @@ async function eachList(rows, stops) {
   }));
 }
 
-const evidence = 'https://app.kogen.studio/workspaces/optimum/projects/kogen/documents/x';
 const provider = name => ({
   name, account: 'Account', kind: 'built in', instructions: { label: 'Setup', href: '/get-started/' },
   roles: {
-    shape: { state: 'role verified', model: 'm', effort: 'e', record: 'r', evidence },
-    build: { state: 'connection tested', model: 'm', effort: 'e', date: '2020-02-29', evidence },
-    review: { state: 'configurable', evidence },
+    shape: { state: 'role verified', model: 'm', effort: 'e', record: 'r' },
+    build: { state: 'connection tested', model: 'm', effort: 'e', date: '2020-02-29' },
+    review: { state: 'configurable' },
   },
 });
 

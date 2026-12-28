@@ -33,7 +33,7 @@ The build stops on a `.mdx` article with a `<Tweet>` that has no `import Tweet f
 The build stops on a redirect list that is not a JSON object, or on an entry whose address or target is not `/notes|announcements/YYYY-MM-DD/<name>/`, that points to itself or to the other collection, whose old address is a published article, whose target has no article with that date, or whose target is itself redirected.
 
 ## CHCK-11 Provider data
-The build stops when provider names differ from `src/data/cli-provider-names.txt` or repeat in either file; when `account`, `kind`, or the instructions label or link is blank; when the link is neither `https://` nor a path from the root; when a role is missing, has another state or no evidence address in the Kogen Studio documents; or when a role verified state lacks model, effort or record, or a connection tested state lacks model, effort or a real `YYYY-MM-DD` date.
+The build stops when provider names differ from `src/data/cli-provider-names.txt` or repeat in either file; when `account`, `kind`, or the instructions label or link is blank; when the link is neither `https://` nor a path from the root; when a role is missing or has another state; or when a role verified state lacks model, effort or record, or a connection tested state lacks model, effort or a real `YYYY-MM-DD` date.
 
 ## CHCK-12 Site identity
 The build stops when `agent-site.json` is not a JSON object, its `origin` is not an `https` address without a last slash, or `name`, `description` or `whenToUse` is blank.

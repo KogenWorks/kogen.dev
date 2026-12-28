@@ -228,7 +228,6 @@ Feature: Build checks
       | providers.0.roles.build | (delete) |
       | providers.0.roles.review | (delete) |
       | providers.0.roles.shape.state | "tested" |
-      | providers.0.roles.shape.evidence | "https://example.com/" |
       | providers.0.roles.shape.model | "" |
       | providers.0.roles.shape.effort | (delete) |
       | providers.0.roles.shape.record | (delete) |
