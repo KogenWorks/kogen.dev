@@ -69,6 +69,12 @@ the same draft and publication fields as announcements, but published URLs use
 `/notes/YYYY-MM-DD/slug/`. Add supporting media under `public/notes/` and use
 root-relative paths from the Markdown source.
 
+Each note also needs `topics`: one to three from the list in
+`src/content.config.ts`, with the note's main subject first. The build picks up
+to three related notes from them. Two notes that link to each other in their
+text get 2 points. Each shared topic gets 1 point, plus 1 for each of the two
+notes that has it as its main subject. On a tie the newer note comes first.
+
 ### Tweet embeds
 
 Use MDX (`.mdx`) for Notes containing tweet components:

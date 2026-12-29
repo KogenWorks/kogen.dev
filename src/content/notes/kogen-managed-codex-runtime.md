@@ -4,6 +4,7 @@ summary: Kogen pins a tested Codex version and runs it with its own settings and
 author: Almir Sarajčić
 status: published
 publishedAt: 2026-09-16T17:16:00Z
+topics: [harness]
 ---
 I use ChatGPT and its Codex for my own work. Kogen also uses Codex to shape and build features.
 Previously, Kogen picked up whichever Codex was installed and logged in on my

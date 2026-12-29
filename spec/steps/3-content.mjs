@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, symlinkSync } from 'node:fs';
 import { join } from 'node:path';
-import { root, site } from '../lib/world.mjs';
+import { command, root, site, work, write } from '../lib/world.mjs';
 import { decode } from '../lib/html.mjs';
 import { records } from '../lib/gherkin.mjs';
-import { drafts, tweetId, tweetText } from '../lib/fixtures.mjs';
+import { drafts, fixtures, relatedNotes, tweetId, tweetText } from '../lib/fixtures.mjs';
 import { allEntries, dateLabel, published } from '../lib/entries.mjs';
 
 const origin = 'https://kogen.dev';
@@ -41,12 +41,49 @@ export default [
       assert.ok(article.all('a.back').some(node => node.getAttribute('href') === `/${entry.collection}/`), entry.slug);
     }
   }],
-  [/^every published note links its neighbors$/, async () => {
+  [/^every published note lists its closest published notes$/, async () => {
     const built = await site();
     const notes = published('notes');
-    for (const [i, note] of notes.entries()) {
-      const found = built.page(note.url).all('.more-notes a').map(node => [node.text, node.getAttribute('href')]);
-      assert.deepEqual(found, [notes[i - 1], notes[i + 1]].filter(Boolean).map(other => [other.title, other.url]), note.slug);
+    const bySlug = new Map(notes.map(note => [note.slug, note]));
+    for (const note of notes) {
+      const page = built.page(note.url);
+      const expected = relatedNotes[note.slug].map(id => bySlug.get(id));
+      const sections = page.all('.related-notes');
+      if (expected.length === 0) {
+        assert.equal(sections.length, 0, note.slug);
+        continue;
+      }
+      assert.equal(sections.length, 1, note.slug);
+      assert.equal(sections[0].one('h2').text, 'Related notes', note.slug);
+      const links = sections[0].all('li').map(li => {
+        const a = li.one('a');
+        assert.equal(li.text, a.text, `${note.slug}: unexpected label`);
+        return [a.text, a.getAttribute('href')];
+      });
+      assert.deepEqual(links, expected.map(other => [other.title, other.url]), note.slug);
+    }
+  }],
+  [/^a note without a known topic fails the build$/, async () => {
+    const cases = [
+      ['unknown topic', 'topics: ["no-such-topic"]\n', /note-d[\s\S]*topics/],
+      ['no topic', '', /note-d[\s\S]*topics/],
+    ];
+    for (const [label, topics, pattern] of cases) {
+      const dir = join(work, `topics-${label.replaceAll(' ', '-')}`);
+      for (const path of ['src', 'public', 'scripts', 'lib', 'functions', 'astro.config.mjs', 'tsconfig.json', 'package.json', 'agent-site.json']) {
+        cpSync(join(root, path), join(dir, path), { recursive: true, dereference: true });
+      }
+      mkdirSync(join(dir, 'node_modules'));
+      for (const entry of readdirSync(join(root, 'node_modules'))) {
+        if (!['.astro', '.vite', '.cache'].includes(entry)) symlinkSync(join(root, 'node_modules', entry), join(dir, 'node_modules', entry));
+      }
+      rmSync(join(dir, 'src/content'), { recursive: true });
+      const files = fixtures();
+      files['src/content/notes/note-d.md'] = files['src/content/notes/note-d.md'].replace('topics: ["cache"]\n', topics);
+      write(dir, files);
+      const { code, output } = await command(['node_modules/astro/bin/astro.mjs', 'build'], { cwd: dir });
+      assert.notEqual(code, 0, `${label} should fail`);
+      assert.match(output, pattern, `${label} error message`);
     }
   }],
   [/^every published note carries matching BlogPosting data$/, async () => {

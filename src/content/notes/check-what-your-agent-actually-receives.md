@@ -4,6 +4,7 @@ summary: In Optimum Codegen, 31 rules we had written for the build agents reache
 author: Almir Sarajčić
 status: published
 publishedAt: 2026-09-22
+topics: [instructions, checks]
 ---
 
 Before Kogen there was Optimum Codegen. Over about a year we wrote rules for its

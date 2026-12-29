@@ -21,6 +21,7 @@ const notes = defineCollection({
   status: z.enum(['draft','published']).default('draft'),
   publishedAt: z.coerce.date().optional(),
   updatedAt: z.coerce.date().optional(),
+  topics: z.array(z.enum(['cache','chatgpt-app','checks','cost','harness','instructions','mac-setup','requirements','unattended'])).min(1).max(3),
  }).refine(entry => entry.status !== 'published' || Boolean(entry.publishedAt), {
   message: 'Published notes require a publication date.',
  }).refine(entry => !entry.updatedAt || !entry.publishedAt || entry.updatedAt >= entry.publishedAt, {

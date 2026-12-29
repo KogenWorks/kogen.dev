@@ -4,6 +4,7 @@ summary: A Stop hook makes declared checks part of finishing instead of trusting
 author: Almir Sarajčić
 status: published
 publishedAt: 2026-09-17
+topics: [checks]
 ---
 
 An agent can say the tests passed, list the files it changed, mention a clean

@@ -4,6 +4,7 @@ summary: What our benchmarks taught us about giving coding agents a useful targe
 author: Almir Sarajčić
 status: published
 publishedAt: 2026-10-27T17:02:13Z
+topics: [requirements, checks]
 ---
 I started out [choosing a language for Kogen](/announcements/2026-10-27/kogen-is-now-written-in-go/). I wanted to see what agents could implement and how much of their work I’d have to correct. It seemed like I’d end up with a table and pick a language. The runs went into [Kogen Bench](https://bench.kogen.dev). I did pick Go eventually, but somewhere along the way I started paying more attention to what we were giving the agents.
 

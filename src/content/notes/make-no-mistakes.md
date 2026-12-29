@@ -4,6 +4,7 @@ summary: Preventable mistakes enter an agent-led Build through ambiguity. Make t
 author: Almir Sarajčić
 status: published
 publishedAt: 2026-09-19T20:25:23Z
+topics: [requirements, checks]
 ---
 I want to change how a failed build looks. What does “keep the existing behavior” mean here? For me, I still need to find that build in history and retry it. I don't care if the button moves. If I want the agent to leave the rest alone, I have to say where the screen ends and what it can change.
 

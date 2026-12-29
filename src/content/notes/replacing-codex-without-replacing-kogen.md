@@ -4,6 +4,7 @@ summary: I want to try other coding agents without handing them Kogen's checks, 
 author: Almir Sarajčić
 status: published
 publishedAt: 2026-09-21
+topics: [harness, checks]
 ---
 
 Kogen currently uses Codex to write code during a Build. I want to try Pi and

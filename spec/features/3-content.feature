@@ -6,8 +6,9 @@ Feature: Notes and announcements
   Scenario: CONT-2 entry pages
     Then every published entry page shows its own details
 
-  Scenario: CONT-3 neighboring notes
-    Then every published note links its neighbors
+  Scenario: CONT-3 related notes
+    Then every published note lists its closest published notes
+    And a note without a known topic fails the build
 
   Scenario: CONT-4 note structured data
     Then every published note carries matching BlogPosting data

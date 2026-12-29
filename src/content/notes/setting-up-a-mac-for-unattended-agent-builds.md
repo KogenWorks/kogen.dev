@@ -4,6 +4,7 @@ summary: "What I changed on a spare Mac so coding agents can build, test and sur
 author: "Almir Sarajčić"
 status: "published"
 publishedAt: "2026-12-21"
+topics: [unattended, mac-setup]
 ---
 
 `fseventsd` is the macOS background process that watches the filesystem and logs every file created, changed or deleted so Spotlight, Time Machine and apps know what moved. During a single coding-agent build and test run, tools create and delete tens of thousands of temporary files, and I kept catching `fseventsd` pinned at 100% of a CPU core trying to keep up.

@@ -1,14 +1,13 @@
 ---
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { visibleNotes, noteDateLabel, notePath, noteUrl } from '../../lib/notes';
+import { notesWithRelated, noteDateLabel, notePath, noteUrl } from '../../lib/notes';
 import site from '../../../agent-site.json';
 export async function getStaticPaths() {
- const notes = await visibleNotes();
- return notes.map((note, i) => ({params:{path:notePath(note)},props:{note,newer:notes[i-1],older:notes[i+1]}}));
+ const items = await notesWithRelated();
+ return items.map(({note, related}) => ({params:{path:notePath(note)},props:{note,related}}));
 }
-const { note, newer, older } = Astro.props;
-const related = [['Newer', newer], ['Older', older]].filter(([, entry]) => entry) as [string, NonNullable<typeof newer>][];
+const { note, related } = Astro.props;
 const url = new URL(Astro.url.pathname, site.origin).href;
 const jsonLd = note.data.status === 'published' ? {
  '@context': 'https://schema.org', '@type': 'BlogPosting', headline: note.data.title, description: note.data.summary, url, mainEntityOfPage: url,
@@ -24,7 +23,7 @@ const { Content } = await render(note);
  <p class="post-meta">{note.data.author}{note.data.status === 'draft' ? ' · Draft' : <> · <time datetime={note.data.publishedAt!.toISOString()}>{noteDateLabel(note.data.publishedAt!)}</time></>}{note.data.updatedAt && <> · Updated <time datetime={note.data.updatedAt.toISOString()}>{noteDateLabel(note.data.updatedAt)}</time></>}</p>
  {note.data.status === 'draft' && <p class="draft-note">This note is an editorial draft. Its publication date is still to be confirmed.</p>}
  <Content/>
- {related.length > 0 && <div class="more-notes"><h2>More notes</h2><ul>{related.map(([label, entry]) => <li>{label}: <a href={noteUrl(entry)}>{entry.data.title}</a></li>)}</ul></div>}
+ {related.length > 0 && <section class="related-notes"><h2>Related notes</h2><ul>{related.map((entry) => <li><a href={noteUrl(entry)}>{entry.data.title}</a></li>)}</ul></section>}
  <a class="back" href="/notes/">← All notes</a>
  </article></main>
 </Base>

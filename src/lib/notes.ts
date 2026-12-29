@@ -6,6 +6,33 @@ export async function visibleNotes() {
   .sort((a,b) => (b.data.publishedAt?.getTime() ?? 0) - (a.data.publishedAt?.getTime() ?? 0) || a.id.localeCompare(b.id));
 }
 
+const linkedNotes = (note: CollectionEntry<'notes'>) =>
+ new Set([...(note.body ?? '').matchAll(/\/notes\/\d{4}-\d{2}-\d{2}\/([a-z0-9-]+)/g)].map((match) => match[1]));
+
+export async function notesWithRelated() {
+ const notes = await visibleNotes();
+ const links = new Map(notes.map((note) => [note.id, linkedNotes(note)]));
+ const score = (note: CollectionEntry<'notes'>, other: CollectionEntry<'notes'>) => {
+  const linked = links.get(note.id)!.has(other.id) || links.get(other.id)!.has(note.id);
+  const shared = [...new Set(note.data.topics)].filter((topic) => other.data.topics.includes(topic));
+  return shared.reduce(
+   (sum, topic) => sum + 1 + Number(topic === note.data.topics[0]) + Number(topic === other.data.topics[0]),
+   linked ? 2 : 0,
+  );
+ };
+
+ return notes.map((note) => ({
+  note,
+  related: notes
+   .filter((other) => other.id !== note.id)
+   .map((other) => ({ other, score: score(note, other) }))
+   .filter((candidate) => candidate.score > 0)
+   .sort((a, b) => b.score - a.score)
+   .slice(0, 3)
+   .map(({ other }) => other),
+ }));
+}
+
 export const noteDateLabel = (date: Date) => date.toLocaleDateString('en-GB', {day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
 
 export function notePath(note: CollectionEntry<'notes'>) {

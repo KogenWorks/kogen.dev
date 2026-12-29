@@ -4,6 +4,7 @@ summary: "I rolled back ChatGPT desktop, but the older version couldn’t read s
 author: "Almir Sarajčić"
 status: "published"
 publishedAt: "2026-11-27"
+topics: [chatgpt-app]
 ---
 Tired of ChatGPT bugs, I got on a mission to fix it once and for all. The source is not open, but that didn’t stop me. In [Fine, I’ll Fix ChatGPT Myself](/notes/2026-11-26/fine-i-ll-fix-chatgpt-myself/), I wrote about patching the desktop app. That came with a workaround for communication between chats.
 

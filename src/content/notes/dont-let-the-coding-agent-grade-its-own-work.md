@@ -4,6 +4,7 @@ summary: Why Kogen lets the Developer run focused tests but reserves final verif
 author: Almir Sarajčić
 status: published
 publishedAt: 2026-09-12
+topics: [checks]
 ---
 When a coding agent finishes a change, it is tempting to ask that same agent to
 run the final checks and report whether the work passed.

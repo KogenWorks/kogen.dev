@@ -4,6 +4,7 @@ summary: The setting for a calmer Codex terminal—and what a small startup comp
 author: Almir Sarajčić
 status: published
 publishedAt: 2026-09-11
+topics: [mac-setup]
 ---
 Codex's terminal interface enables animations by default. To disable the welcome
 animation, shimmer effects, and animated spinners, add this to

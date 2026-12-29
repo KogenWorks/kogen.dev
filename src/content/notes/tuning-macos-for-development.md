@@ -5,6 +5,7 @@ author: "Almir Sarajčić"
 status: "published"
 publishedAt: "2026-10-30"
 updatedAt: "2026-11-03"
+topics: [mac-setup]
 ---
 
 Git disappeared during a test. I was in the middle of a Kogen build when the App Store started updating Xcode, so that one was fairly easy to explain. I turned off automatic updates in the App Store. I’ll install those updates when I’m done building. I left the security updates in Software Update alone.

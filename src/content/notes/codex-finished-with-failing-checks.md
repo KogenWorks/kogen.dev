@@ -4,6 +4,7 @@ summary: Codex can exhaust its attempts to fix a failing check while the surroun
 author: Almir Sarajčić
 status: published
 publishedAt: 2026-09-15
+topics: [checks, harness]
 ---
 
 Run it from a script. Tell it to change something, give it a check, and make that check fail. Give it the failure twice and tell it to stop if it fails a third time. That’s roughly the setup we had for this little test in Kogen. Did the script get an error from Codex? Nope. It got a zero.

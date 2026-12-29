@@ -4,6 +4,7 @@ summary: "The boring Jev uses I've found in Kogen: reading an agent's notes and 
 author: Almir Sarajčić
 status: published
 publishedAt: 2026-10-01
+topics: [requirements, cost]
 ---
 
 Jev [came out a little over two weeks ago](https://typesafe.ai/blog/introducing-system-one-models-and-jev), and you've probably seen plenty of demos and interesting use cases by now. Now that the dust has settled a little, let's talk about some boring, concrete ones.

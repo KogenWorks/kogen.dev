@@ -1,4 +1,4 @@
-const entry = (fields, body = 'Body text.') => `---\n${Object.entries(fields).map(([key, value]) => `${key}: ${value}`).join('\n')}\n---\n\n${body}\n`;
+const entry = (fields, body = 'Body text.') => `---\n${Object.entries(fields).map(([key, value]) => `${key}: ${Array.isArray(value) ? JSON.stringify(value) : value}`).join('\n')}\n---\n\n${body}\n`;
 const quote = value => JSON.stringify(value);
 
 export const code = '  first line\n    indented line\n\n  last <line> & "end"';
@@ -16,13 +16,13 @@ const published = (slug, date, extra = {}) => ({
 
 export const entries = {
   notes: [
-    published('note-tie-a', '2020-03-01', { title: 'Alpha & <one> "two"', summary: 'Sum & <angle> "quoted"' }),
-    published('note-tie-b', '2020-03-01'),
-    published('note-late', '2020-02-10T23:30:00Z', { updatedAt: '2020-04-05T23:30:00Z' }),
-    published('note-d', '2020-01-05'),
-    published('note-e', '2020-01-04'),
-    published('note-f', '2020-01-03'),
-    published('note-code', '2020-01-02'),
+    published('note-tie-a', '2020-03-01', { title: 'Alpha & <one> "two"', summary: 'Sum & <angle> "quoted"', topics: ['cache'] }),
+    published('note-tie-b', '2020-03-01', { topics: ['cache', 'checks'] }),
+    published('note-late', '2020-02-10T23:30:00Z', { updatedAt: '2020-04-05T23:30:00Z', topics: ['cache'] }),
+    published('note-d', '2020-01-05', { topics: ['cache'] }),
+    published('note-e', '2020-01-04', { topics: ['checks'] }),
+    published('note-f', '2020-01-03', { topics: ['harness'] }),
+    published('note-code', '2020-01-02', { topics: ['unattended'] }),
   ],
   announcements: [
     published('news-tie-a', '2020-03-02', { title: 'Release & <notes> "now"', summary: 'News & <angle> "quoted"' }),
@@ -31,8 +31,20 @@ export const entries = {
   ],
 };
 
+const noteLinks = { 'note-tie-a': '/notes/2020-01-03/note-f/', 'note-late': '/notes/2020-01-05/note-d/' };
+
+export const relatedNotes = {
+  'note-tie-a': ['note-tie-b', 'note-late', 'note-d'],
+  'note-tie-b': ['note-tie-a', 'note-late', 'note-d'],
+  'note-late': ['note-d', 'note-tie-a', 'note-tie-b'],
+  'note-d': ['note-late', 'note-tie-a', 'note-tie-b'],
+  'note-e': ['note-tie-b'],
+  'note-f': ['note-tie-a'],
+  'note-code': [],
+};
+
 export const drafts = {
-  notes: [{ slug: 'secret-undated-note' }, { slug: 'secret-dated-note', publishedAt: '2030-01-01' }],
+  notes: [{ slug: 'secret-undated-note', topics: ['cache'] }, { slug: 'secret-dated-note', publishedAt: '2030-01-01', topics: ['cache'] }],
   announcements: [{ slug: 'secret-undated-news' }, { slug: 'secret-dated-news', publishedAt: '2030-01-02' }],
 };
 for (const list of Object.values(drafts)) {
@@ -76,6 +88,7 @@ export function fixtures() {
       const { slug, title, summary, author, ...dates } = item;
       let body = `Body of ${slug}.`;
       let extension = 'md';
+      if (noteLinks[slug]) body += `\n\n[Another note](${noteLinks[slug]})`;
       if (slug === 'note-code') body += `\n\n\`\`\`text\n${code}\n\`\`\``;
       if (slug === 'news-tie-b') {
         extension = 'mdx';
@@ -83,8 +96,8 @@ export function fixtures() {
       }
       files[`src/content/${collection}/${slug}.${extension}`] = entry({ title: quote(title), summary: quote(summary), author: quote(author), status: 'published', ...dates }, body);
     }
-    for (const { slug, title, summary, author, publishedAt } of drafts[collection]) {
-      files[`src/content/${collection}/${slug}.md`] = entry({ title, summary, author, ...(publishedAt ? { status: 'draft', publishedAt } : {}) });
+    for (const { slug, title, summary, author, publishedAt, topics } of drafts[collection]) {
+      files[`src/content/${collection}/${slug}.md`] = entry({ title, summary, author, ...(topics ? { topics } : {}), ...(publishedAt ? { status: 'draft', publishedAt } : {}) });
     }
   }
   return files;

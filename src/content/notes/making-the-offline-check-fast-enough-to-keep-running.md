@@ -4,6 +4,7 @@ summary: A slow verification step gets deferred or skipped. Here's how Kogen kep
 author: Almir Sarajčić
 status: published
 publishedAt: 2026-09-18
+topics: [checks, mac-setup]
 ---
 A slow check is a check people stop running. If it takes minutes to find out
 whether a change actually works, you run it less often, batch up more changes
