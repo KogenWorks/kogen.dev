@@ -1,16 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" role="img" aria-label="Kogen Studio mark">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" role="img" aria-label="Kogen Studio mark">
   <defs>
-    <mask id="ks-dark" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
-      <rect width="100" height="100" fill="#FFFFFF"/>
-      <rect x="11" y="21" width="58" height="58" rx="11" fill="#000000" transform="rotate(45 40 50)"/>
+    <mask id="ks-dark" maskUnits="userSpaceOnUse" x="0" y="0" width="144" height="144">
+      <rect width="144" height="144" fill="#FFFFFF"/>
+      <polygon points="58.1,47.0 37.5,83.0 78.7,83.0" fill="none" stroke="#000000" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="58.1" cy="47.0" r="8.5" fill="#000000"/>
+      <circle cx="37.5" cy="83.0" r="8.5" fill="#000000"/>
+      <circle cx="78.7" cy="83.0" r="8.5" fill="#000000"/>
     </mask>
   </defs>
-  <g mask="url(#ks-dark)">
-    <rect x="33" y="25" width="50" height="50" rx="8" fill="#FFFFFF" transform="rotate(45 58 50)"/>
-  </g>
-  <rect x="15" y="25" width="50" height="50" rx="8" fill="#CF4519" transform="rotate(45 40 50)"/>
-  <polygon points="40,37.5 29,57 51,57" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="40" cy="37.5" r="5.2" fill="#FFFFFF"/>
-  <circle cx="29" cy="57" r="5.2" fill="#FFFFFF"/>
-  <circle cx="51" cy="57" r="5.2" fill="#FFFFFF"/>
+  <path d="M141.007 69.0072C142.66 70.6601 142.66 73.3399 141.007 74.9927L87.1392 128.861C85.4864 130.514 82.8066 130.514 81.1537 128.861L73.3882 121.095L117.226 77.258C120.127 74.3563 120.127 69.6517 117.226 66.75L73.3842 22.9085L81.1537 15.139C82.8066 13.4861 85.4864 13.4861 87.1392 15.139L141.007 69.0072Z" fill="#FFFFFF"/>
+  <path d="M55.1084 15.1394C56.7612 13.4866 59.4409 13.4868 61.0938 15.1394L114.964 69.0085C116.616 70.6613 116.616 73.3411 114.964 74.9939L61.0938 128.863C59.4409 130.515 56.7611 130.516 55.1084 128.863L1.23926 74.9939C-0.413266 73.3412 -0.413137 70.6614 1.23926 69.0085L55.1084 15.1394Z" fill="#FFFFFF" mask="url(#ks-dark)"/>
 </svg>
