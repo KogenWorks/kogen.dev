@@ -7,7 +7,7 @@ The production build publishes exactly `/`, `/get-started/`, `/learn/`, `/origin
 On each of those pages `og:image` and `twitter:image` name the same 1200 by 630 PNG inside the build, with that width and height, a non-empty alt text on both, and a `summary_large_image` card. A note or announcement uses its own card under `/notes/social/` or `/announcements/social/`, `/studio/` uses the Studio card, every other page uses the Kogen card. `og:type` is `article` on note pages and `website` elsewhere.
 
 ## PAGE-3 Header and footer
-Each of those pages links home from the header logo, lists Get started, Learn, How it works, Notes, Announcements, Origins and Studio in the header in that order, and has in the footer a mail link to almir@optimum.ba, then Bench, About, Contact, Privacy, Terms and Studio, then the Apache 2.0 license link. `/studio/` says "Commercial license" instead and has no Apache 2.0 link.
+Each of those pages links home from the header logo, lists Get started, Learn, How it works, Notes, Announcements, Origins and Studio in the header in that order, and has in the footer a mail link to almir@optimum.ba, then Bench, About, Contact, Privacy, Terms and Studio, then the Apache 2.0 license link. `/studio/` and `/terms/` say "Commercial license" instead and have no Apache 2.0 link.
 
 ## PAGE-4 Copy button
 Every code block inside article text and the start prompt on the homepage get a button that copies exactly that block's code.

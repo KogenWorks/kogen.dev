@@ -1,9 +1,9 @@
 ---
 import Base from './Base.astro';
-interface Props { title: string; description: string; }
-const { title, description } = Astro.props;
+interface Props { title: string; description: string; footerLicense?: 'apache' | 'commercial'; }
+const { title, description, footerLicense } = Astro.props;
 ---
-<Base title={`${title} — Kogen`} description={description} analytics={false}>
+<Base title={`${title} — Kogen`} description={description} analytics={false} footerLicense={footerLicense}>
   <main id="main" class="wrap">
     <article class="prose">
       <h1>{title}</h1>

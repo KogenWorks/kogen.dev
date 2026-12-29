@@ -8,6 +8,7 @@ import { allEntries, dateLabel, published } from '../lib/entries.mjs';
 
 const origin = 'https://kogen.dev';
 const commercialRoute = '/studio/';
+const commercialFooterRoutes = ['/studio/', '/terms/'];
 const apacheLicense = 'https://www.apache.org/licenses/LICENSE-2.0';
 const content = (page, attribute, name) => {
   const found = page.all('meta').filter(node => node.getAttribute(attribute) === name);
@@ -113,8 +114,8 @@ export default [
     assert.equal(header.one('a.brand').all('img').length, 1, route);
     assert.deepEqual(anchors(header.all('nav a')), records(rows).map(row => [row.label, row.href]), route);
   })],
-  [/^every published page has the footer links, with "(.+)" in place of the license link on \/studio\/$/, (context, [, notice], rows) => eachPage((page, route) => {
-    const commercial = route === commercialRoute;
+  [/^every published page has the footer links, with "(.+)" in place of the license link on \/studio\/ and \/terms\/$/, (context, [, notice], rows) => eachPage((page, route) => {
+    const commercial = commercialFooterRoutes.includes(route);
     const expected = records(rows).filter(row => !commercial || row.href !== apacheLicense);
     const footer = page.one('footer');
     const found = anchors(footer.all('a')).filter(([, href]) => href !== 'https://almirsarajcic.com');
