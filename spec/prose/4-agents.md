@@ -7,7 +7,7 @@ Every page of PAGE-1 has a Markdown file at the address its head links and a cop
 Every code block of a page's main content is fenced in its Markdown with its text lines and their indentation unchanged.
 
 ## AGNT-3 Agent guide
-`/llms.txt` links the homepage Markdown, `/about/`, `/contact/`, `/privacy/`, `/providers/` and the sitemap.
+`/llms.txt` links the homepage Markdown, `/about/`, `/contact/`, `/privacy/`, `/providers/`, `/studio/` and the sitemap.
 
 ## AGNT-4 Static headers
 `_headers` serves `/*.md` as Markdown, marks `/agent-content/*` `noindex`, and gives `/*.md`, `/index.md` and `/providers/index.md` a canonical link to their pages.

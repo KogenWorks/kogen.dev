@@ -14,6 +14,7 @@ Feature: Agents, redirects and Markdown
       | /contact/   |
       | /privacy/   |
       | /providers/ |
+      | /studio/    |
       | /sitemap.xml |
 
   Scenario: AGNT-4 static headers

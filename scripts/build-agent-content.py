@@ -45,6 +45,8 @@ def render(node,origin,list_marker='- '):
     if t=='img' and a.get('alt'):return '!['+a['alt'].replace(']','\\]')+']('+urljoin(origin,a.get('src',''))+')'
     if re.fullmatch('h[1-6]',t):return '\n\n'+'#'*int(t[1])+' '+re.sub(r'\s+',' ',body).strip()+'\n\n'
     if t in {'p','div','section','article','main','header','dl','blockquote','table','tr'}:return '\n\n'+body.strip()+'\n\n'
+    if t=='dt':return '\n'+body.strip()+': '
+    if t=='dd':return body.strip()+'\n'
     if t=='ul':return '\n'+body+'\n'
     if t=='li':return '\n'+list_marker+body.strip()+'\n'
     if t in {'td','th'}:return body.strip()+' | '
@@ -96,7 +98,7 @@ for page in dist.rglob('*.html'):
 # Existing themed exports and instructions remain authored; append a dedicated, discoverable guide.
 llms=dist/'llms.txt';existing=llms.read_text() if llms.exists() else '# '+config['name']+'\n\n'+config['description']+'\n'
 if '## When to use' not in existing:existing+='\n## When to use\n\n'+config['whenToUse']+'\n\n'
-existing+='\n## Public site resources\n\n- [Homepage Markdown]('+origin+'/index.md)\n- [About]('+origin+'/about/)\n- [Contact]('+origin+'/contact/)\n- [Privacy]('+origin+'/privacy/)\n- [Providers]('+origin+'/providers/)\n- [Sitemap]('+origin+'/sitemap.xml)\n'
+existing+='\n## Public site resources\n\n- [Homepage Markdown]('+origin+'/index.md)\n- [About]('+origin+'/about/)\n- [Contact]('+origin+'/contact/)\n- [Privacy]('+origin+'/privacy/)\n- [Providers]('+origin+'/providers/)\n- [Studio]('+origin+'/studio/): Local and self-hosted BYOK workspace with Product Room, Lab, and Workshop\n- [Sitemap]('+origin+'/sitemap.xml)\n'
 llms.write_text(existing)
 headers=dist/'_headers';body=headers.read_text() if headers.exists() else ''
 body+=f'\n/*.md\n  Content-Type: text/markdown; charset=utf-8\n  Link: <{origin}/:splat/>; rel="canonical"\n'
