@@ -26,7 +26,7 @@ Open-source `kogen` lives inside a single Git repository and handles shaping, ap
 
 In practice, your agent connects to `studio mcp` over stdio to read decisions and log Lab findings while you check decision state (`studio decisions-check`) or dispatch queued work (`studio queue run`) from the terminal.
 
-Studio never calls a model itself. It has no token markup and no hosted inference. Your agents use your own API keys or subscriptions, and licensing is an offline Ed25519 key so nothing phones home unless you configure it to.
+Studio never calls a model itself. It has no token markup and no hosted inference. Your agents use your own API keys or subscriptions, and licensing is an offline signed license key so nothing phones home unless you configure it to.
 
 ## Requirements and pricing
 
