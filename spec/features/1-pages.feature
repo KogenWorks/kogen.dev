@@ -33,7 +33,6 @@ Feature: Pages
     And every published page has the footer links, with "Commercial license" in place of the license link on /studio/ and /terms/
       | label               | href                                       |
       | almir@optimum.ba    | mailto:almir@optimum.ba                    |
-      | Bench               | https://bench.kogen.dev                    |
       | About               | /about/                                    |
       | Contact             | /contact/                                  |
       | Privacy             | /privacy/                                  |
